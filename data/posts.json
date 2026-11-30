@@ -1,5 +1,104 @@
 [
  {
+  "id": 566330,
+  "date": "2026-11-30T11:30:32",
+  "link": "https://www.blocktempo.com/bitcoin-fund-manager-bear-market-years-strong-demand/",
+  "title": "比特幣暴跌該抄底？Byworth：優先股股息要靈活、現金緩衝才是護城河",
+  "excerpt": "BYZ Partners 管理合夥人 Richard Byworth 直言，STRC、SATA 等優先股工具尚",
+  "category": "比特幣",
+  "tags": [
+   "比特幣"
+  ]
+ },
+ {
+  "id": 566334,
+  "date": "2026-11-30T11:14:12",
+  "link": "https://www.blocktempo.com/ai-investor-letter-superintelligence-2028-ai-revenue-trillion/",
+  "title": "25歲AI股神單季慘崩65%，167頁信喊：2028超級智慧降臨",
+  "excerpt": "Leopold Aschenbrenner旗下基金單季淨值暴跌65%，他卻在167頁投資者信中加碼看多：超級智",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 566337,
+  "date": "2026-11-30T10:50:59",
+  "link": "https://www.blocktempo.com/bitcoin-zero-chamath-palihapitiya-ai-cryptography-attack-rsa-elliptic-curve/",
+  "title": "比特幣會歸零嗎？Social Capital 創辦人：AI 可能讓密碼學「不切實際」變可行",
+  "excerpt": "AI 代理正在攻破數學與密碼學的舊假設，Social Capital 創辦人 Chamath Palihapi",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 566275,
+  "date": "2026-11-30T10:29:21",
+  "link": "https://www.blocktempo.com/massachusetts-crypto-atm-ban-bill-deadline-fbi-losses/",
+  "title": "麻州加密 ATM 禁令倒數！FBI 資料揭 3.89 億美元詐騙黑洞",
+  "excerpt": "麻薩諸塞州的加密貨幣 ATM 禁令法案卡在參議院歲入委員會已逾八個月，若未能在 1 月 5 日會期結束前完成三",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 566340,
+  "date": "2026-11-30T10:15:02",
+  "link": "https://www.blocktempo.com/openai-apple-counterclaim-ai-hardware-entry-control-lawsuit-81-page/",
+  "title": "OpenAI反殺蘋果：81頁訴狀引爆AI入口爭奪戰",
+  "excerpt": "OpenAI 正式反訴蘋果，81 頁訴狀列出 12 項指控，直指蘋果竊密、脅迫供應鏈、限制人才流動。兩年前還是",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 566298,
+  "date": "2026-11-30T09:26:28",
+  "link": "https://www.blocktempo.com/russia-regulated-crypto-trading-pivot-latvia-fiu-a7-network-sanctions/",
+  "title": "俄羅斯加密交易走向合法化！拉脫維亞 FIU：制裁確實奏效",
+  "excerpt": "拉脫維亞金融情報單位（FIU）副首長 Paulis Iļjenkovs 指出，俄羅斯從 2022 年還在討論全",
+  "category": "法規",
+  "tags": [
+   "法規"
+  ]
+ },
+ {
+  "id": 566289,
+  "date": "2026-11-30T09:26:17",
+  "link": "https://www.blocktempo.com/yzi-labs-robotics-investment-outpaces-crypto-startups-ella-zhang/",
+  "title": "CZ 家族辦公室加碼機器人！YZi Labs 投資首度超車加密",
+  "excerpt": "YZi Labs 兩年投入 9.05 億美元完成 134 筆投資，機器人以 2.42 億美元首度超越加密與區塊",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 566282,
+  "date": "2026-11-30T09:26:12",
+  "link": "https://www.blocktempo.com/cryptography-incident-review-group-cirg-ai-encryption-breakthrough-rumors-coinbase/",
+  "title": "AI 破解加密貨幣傳聞四起！21 位密碼學家組 CIRG 上火線",
+  "excerpt": "AI 實驗室是否握有破解現代密碼學的能力，過去兩週在社群平台瘋傳。21 位密碼學家 11 月 29 日讓獨立組",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 566306,
+  "date": "2026-11-30T09:21:56",
+  "link": "https://www.blocktempo.com/morning-roundup-btc-601k-eth-1660-fear-index-19/",
+  "title": "比特幣回彈6.1萬、以太坊1681鎂！美股黑五收漲，恐慌指數續升",
+  "excerpt": "比特幣24小時回升1.49%至60,126美元、以太坊反彈1.07%至1,660美元。美股Black Frid",
+  "category": "市場分析",
+  "tags": [
+   "市場分析"
+  ]
+ },
+ {
   "id": 566009,
   "date": "2026-11-29T17:27:33",
   "link": "https://www.blocktempo.com/injective-sec-order-book-tokenized-stocks-innovation-exemption/",
@@ -6926,111 +7025,6 @@
   "tags": [
    "即時新聞",
    "市場分析"
-  ]
- },
- {
-  "id": 559714,
-  "date": "2026-11-14T10:27:00",
-  "link": "https://www.blocktempo.com/megaeth-mega-rebrand-layoffs-20-percent-ai-inference-restructuring/",
-  "title": "MegaETH 更名 MEGA 後裁員 20%！L2 走到最後一哩路？",
-  "excerpt": "MegaETH 更名 MEGA 並投入 3,000 萬美元轉攻 AI 推論後，共同創辦人證實裁減 20% 人力",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "以太坊",
-   "即時新聞"
-  ]
- },
- {
-  "id": 559727,
-  "date": "2026-11-14T10:25:43",
-  "link": "https://www.blocktempo.com/zcash-zcg-50000-zec-vote-nsm-dev-fund-lockbox/",
-  "title": "Zcash 5 萬枚 ZEC 退出金庫！11/16 社群投票、8% 撥款轉法務戰備金",
-  "excerpt": "Zcash 社群將在 11 月 16 日至 30 日投票，決定是否把 5 萬枚 ZEC、約佔贊助金庫 55%",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 559735,
-  "date": "2026-11-14T10:25:02",
-  "link": "https://www.blocktempo.com/paraguay-ande-bitcoin-mining-power-contracts-expire-2027-ai-datacenter/",
-  "title": "礦工年繳 3.5 億美元，巴拉圭水電 2027 改給 AI",
-  "excerpt": "巴拉圭國營電力公司 ANDE 宣布，所有加密貨幣礦場的特惠電價合約將在 2027 年 12 月 31 日到期且",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "即時新聞",
-   "比特幣"
-  ]
- },
- {
-  "id": 559739,
-  "date": "2026-11-14T10:24:26",
-  "link": "https://www.blocktempo.com/bitcoin-core-tor-whitelist-flaw-cve-62860-62861-62859-disclosure/",
-  "title": "比特幣節點誤信陌生人！Core 三個漏洞延了 13 個月公開",
-  "excerpt": "Bitcoin Core 週二一次公布三個安全漏洞的細節，全部在 2025 年 10 月就已修補，卻壓了 13",
-  "category": "比特幣",
-  "tags": [
-   "即時新聞",
-   "比特幣"
-  ]
- },
- {
-  "id": 559757,
-  "date": "2026-11-14T10:22:32",
-  "link": "https://www.blocktempo.com/ripple-xrpl-lending-protocol-amendment-vote-progress-bank-loans-launch/",
-  "title": "差 7 票過關！Ripple 要把無擔保放款搬上 XRPL",
-  "excerpt": "Ripple 主導的 XRP Ledger 銀行借貸修法再進帳三票，核心修法與金庫修法各停在 22 與 23",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 559695,
-  "date": "2026-11-14T01:56:38",
-  "link": "https://www.blocktempo.com/asian-star-bnb-shareholder-perk-japan-real-estate-rwa/",
-  "title": "全球首例！日本房企 ASIAN STAR 宣布以 BNB 回饋股東，CZ 力讚",
-  "excerpt": "日本上市企業 ASIAN STAR 公告，該公司宣布導入全球首例以「BNB」發放的股東優待制度，將向合格股東分",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 559662,
-  "date": "2026-11-14T00:43:53",
-  "link": "https://www.blocktempo.com/jensen-huang-resignation-anthropic-ipo-nvidia-100-billion-ai-market-test/",
-  "title": "黃仁勳閃辭衝擊 Anthropic IPO？上市照走但首份財報成硬仗",
-  "excerpt": "Anthropic IPO 在即，輝達創辦人黃仁勳卻於上市前夕突然辭職。這項變動不僅牽動 AI 產業敘事，更直",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "美國"
-  ]
- },
- {
-  "id": 559670,
-  "date": "2026-11-14T00:40:20",
-  "link": "https://www.blocktempo.com/fed-williams-inflation-hawkish-rate-hike-market-bets-three-consecutive/",
-  "title": "Fed 鷹派連環轟炸：威廉姆斯稱通膨「遠超目標」，市場押注利率連三升",
-  "excerpt": "紐約聯準主席威廉姆斯再發鷹派警告，稱通膨「遠超目標」，Fed 還有大量工作要做。利率期貨顯示市場押注 12 月",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 559673,
-  "date": "2026-11-14T00:37:59",
-  "link": "https://www.blocktempo.com/us-stocks-nov13-session-nasdaq-sox-chip-crypto-stocks/",
-  "title": "美股週五高開低走！三大指數翻黑，費半指跌逾 6%，蘋果盤中創 52 週高",
-  "excerpt": "美股週五（11 月 13 日）常規交易進行至午前，三大指數由開盤小漲轉為下跌；截至台北時間 11 月 14 日",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
   ]
  }
 ]
