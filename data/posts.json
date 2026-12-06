@@ -1,5 +1,261 @@
 [
  {
+  "id": 569273,
+  "date": "2026-12-06T20:48:35",
+  "link": "https://www.blocktempo.com/bitcoin-price-breaks-above-46500-dollars-in-sunday-evening-rally/",
+  "title": "比特幣突破 46,500 美元，24 小時漲逾一成",
+  "excerpt": "比特幣在今晚上越過 4.65 萬美元。幣安 BTC/USDT 在台灣時間 20 時 36 分，1 分鐘線收在",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569261,
+  "date": "2026-12-06T18:33:10",
+  "link": "https://www.blocktempo.com/japan-fsa-suspends-yamabuki-audit-firm-over-aqualine-crypto-overstatement/",
+  "title": "漏查加密資產高估，日本會計師事務所停接新案半年",
+  "excerpt": "日本金融廳 12/4 懲戒京都會計師事務所 Yamabuki（監査法人やまぶき），自 12/7 起停接新審計客",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569255,
+  "date": "2026-12-06T18:17:42",
+  "link": "https://www.blocktempo.com/robert-kiyosaki-would-buy-crypto-again-calls-sale-precaution-backlash/",
+  "title": "富爸爸清倉後改口「還會再買比特幣」，態度反覆遭網酸",
+  "excerpt": "《富爸爸，窮爸爸》作者清崎上午表示已出清加密貨幣，下午又補發文說賣出是預防、還會再買。 （前情提要：富爸爸宣布",
+  "category": "比特幣",
+  "tags": [
+   "比特幣"
+  ]
+ },
+ {
+  "id": 569251,
+  "date": "2026-12-06T17:16:18",
+  "link": "https://www.blocktempo.com/zodl-rejects-zcash-coinholder-post-quantum-poll-results-not-binding/",
+  "title": "ZODL 拒背書 Zcash 抗量子投票：結果不算授權",
+  "excerpt": "Zcash 開發團隊 ZODL 今天（12/6）下午發文，表明不背書這場加急的抗量子持幣人投票，並說投票結果不",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569245,
+  "date": "2026-12-06T16:58:27",
+  "link": "https://www.blocktempo.com/asus-compal-deny-nvidia-ai-server-shipment-halt-taiwan-review/",
+  "title": "華碩、仁寶「否認」伺服器停止出貨傳言，但輝達確實在重新評估台灣出貨",
+  "excerpt": "華碩、仁寶週日發重訊，表示伺服器營運與出貨正常。不過輝達給美國證管會的申報通知則寫明，正在重新評估台灣部分受管",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "台灣",
+   "管制"
+  ]
+ },
+ {
+  "id": 569236,
+  "date": "2026-12-06T16:05:43",
+  "link": "https://www.blocktempo.com/chip-dollar-replaces-petrodollar-compute-capital-two-paths-stablecoin-treasuries/",
+  "title": "《温宏駿穩定幣新金融-27》從石油美元到「晶片美元」：算力資本的兩條路，與一枚不會蒸發的美元",
+  "excerpt": "德意志銀行策略師 Mallika Sachdeva 11 月 16 日發布報告，主張「石油美元」正快速被「晶片",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "穩定幣",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 569235,
+  "date": "2026-12-06T16:04:34",
+  "link": "https://www.blocktempo.com/korea-fsc-urges-small-exchanges-hold-all-assets-cold-wallets/",
+  "title": "韓國促小交易所冷錢包拉到 100%，法規下限 80%",
+  "excerpt": "韓國金融委員會上個月訂的交易所資安緊急應變指引，請入出金很少的業者積極考慮，把使用者託管的加密資產 100%",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569231,
+  "date": "2026-12-06T15:42:02",
+  "link": "https://www.blocktempo.com/openai-dot-agent-unprompted-constant-weight-code-record-altman-brouwer/",
+  "title": "OpenAI Dot 主動破數學紀錄，奧特曼再貼出 642",
+  "excerpt": "萊斯大學博士生 Will Echols 只請他的 OpenAI Dot 留意幾個數學問題的新進展，Dot 卻自",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569226,
+  "date": "2026-12-06T15:23:13",
+  "link": "https://www.blocktempo.com/tether-bitcoin-reserve-unchanged-galaxy-alex-thorn-rebuts-selling-claim/",
+  "title": "Tether 被指暴跌中賣比特幣，鏈上 9.7 萬枚沒動",
+  "excerpt": "Build Markets 投資長 Matt Dines 推測，穩定幣發行商 Tether 在比特幣暴跌時賣幣",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569222,
+  "date": "2026-12-06T14:49:17",
+  "link": "https://www.blocktempo.com/blackrock-report-seven-chains-post-quantum-hyperliquid-avalanche-no-roadmap/",
+  "title": "貝萊德幫七條鏈做抗量子體檢，兩條沒有路線圖",
+  "excerpt": "全球最大資產管理公司貝萊德（BlackRock）12/2 發布一份智慧合約區塊鏈研究報告，逐一列出以太坊、So",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569208,
+  "date": "2026-12-06T14:30:41",
+  "link": "https://www.blocktempo.com/standard-chartered-suspends-digital-banking-asia-africa-taiwan-cybersecurity-controls/",
+  "title": "渣打以加強資安為由主動關閉多國網路銀行！台灣也暫停",
+  "excerpt": "渣打 12 月 5 日起在亞非多個市場暫停網銀與手機銀行，新加坡金管局說是集團決定加強網路安全控管，台灣也暫停",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全",
+   "銀行"
+  ]
+ },
+ {
+  "id": 569200,
+  "date": "2026-12-06T14:27:21",
+  "link": "https://www.blocktempo.com/jensen-huang-transcript-trump-asked-fifty-percent-h200-china-fee/",
+  "title": "川普原本想抽輝達一半！黃仁勳國會逐字稿揭 H200 抽成內幕",
+  "excerpt": "眾議院公開黃仁勳 12 月 1 日閉門問話的 253 頁逐字稿：揭露 H200 賣中國要交的 25% 費用，是",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "法規",
+   "美國"
+  ]
+ },
+ {
+  "id": 569203,
+  "date": "2026-12-06T14:20:08",
+  "link": "https://www.blocktempo.com/alibaba-qwen4-35b-a3b-open-weights-apache-license-runs-laptops/",
+  "title": "阿里開放 Qwen4-35B 小模型下載：24GB 筆電就能跑",
+  "excerpt": "阿里巴巴 12 月 4 日開放 Qwen4 系列第一款模型 Qwen4-35B-A3B 下載，採可商用的 Ap",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "中國"
+  ]
+ },
+ {
+  "id": 569196,
+  "date": "2026-12-06T14:06:36",
+  "link": "https://www.blocktempo.com/espresso-pqsb-quantum-safe-bitcoin-laptop-seconds-without-soft-fork/",
+  "title": "抗量子比特幣交易免分叉：Espresso 筆電 17 秒簽好",
+  "excerpt": "區塊鏈研究團隊 Espresso Systems 公布比特幣抗量子交易做法 PQSB，持有人不必等軟分叉，自己",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569189,
+  "date": "2026-12-06T13:37:45",
+  "link": "https://www.blocktempo.com/uxlink-hacker-linked-wallets-lose-millions-on-hyperliquid-eth-longs/",
+  "title": "UXLINK 駭客疑重押 ETH，三天虧逾 1,700 萬鎂",
+  "excerpt": "四個資金同源、其中一個被標記為 UXLINK 駭客的錢包，本週在 Hyperliquid 押上約 8.6 萬枚",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569184,
+  "date": "2026-12-06T13:24:25",
+  "link": "https://www.blocktempo.com/youtube-cuts-fully-ai-songs-from-subscription-payouts-ads-remain/",
+  "title": "YouTube 訂閱費不再分給純 AI 歌，只剩廣告收入能賺",
+  "excerpt": "YouTube 美國時間 12/4 宣布，完全由 AI 生成的歌曲正陸續被排除在音樂訂閱分潤之外，廣告收入照拿",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 569173,
+  "date": "2026-12-06T12:46:32",
+  "link": "https://www.blocktempo.com/second-hand-telstra-router-tailscale-backdoor-named-after-buyer-surname/",
+  "title": "二手路由器開箱驚魂：賣家偷裝後門，直通自家網路（自救檢查方法）",
+  "excerpt": "捷克一名網友在二手平台 Bazoš 花 160 歐元（約新台幣 5,700 元）買下一台二手 5G 路由器，到",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569153,
+  "date": "2026-12-06T12:40:38",
+  "link": "https://www.blocktempo.com/ton-post-quantum-keys-wallets-validators-two-weeks-hard-fork/",
+  "title": "Gram(TON)兩週後開放抗量子金鑰登記：不是立刻換，被破解才硬分叉",
+  "excerpt": "TON Core 表示兩週內主流錢包與驗證者工具將開放預先建立抗量子金鑰，並把新舊金鑰的對應關係記在鏈上；萬一",
+  "category": "區塊鏈平台",
+  "tags": [
+   "區塊鏈平台",
+   "安全"
+  ]
+ },
+ {
+  "id": 569162,
+  "date": "2026-12-06T12:21:56",
+  "link": "https://www.blocktempo.com/trump-keeps-tsmc-golden-shovel-air-force-one-inflates-investment/",
+  "title": "川普帶走台積電動土金鏟子，新美廠將生產最新 1.4 奈米晶片＋先進封裝",
+  "excerpt": "美國總統川普在亞利桑那州當地時間 12/4 下午出席台積電第 5 座晶圓廠動土典禮，用金色鏟子挖完土後說「我想",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569157,
+  "date": "2026-12-06T12:01:35",
+  "link": "https://www.blocktempo.com/andon-labs-ai-agents-start-fifteen-businesses-all-lose-money/",
+  "title": "讓 AI 開公司實驗：全部賠錢，三家在當聖誕老人",
+  "excerpt": "AI 研究公司 Andon Labs 讓 Claude、GPT、Gemini 三個模型各開 5 家真公司，每家",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569113,
+  "date": "2026-12-06T11:35:21",
+  "link": "https://www.blocktempo.com/fincen-delays-mexc-9714-transfer-ban-30-days/",
+  "title": "美國財政部暫緩 MEXC 斷金流令 30 天，生效日延至 2027 年 1 月",
+  "excerpt": "美國財政部 FinCEN 把針對 MEXC Global 的斷金流命令延後 30 天，生效日從 12 月 10",
+  "category": "法規",
+  "tags": [
+   "即時新聞",
+   "法規"
+  ]
+ },
+ {
+  "id": 569125,
+  "date": "2026-12-06T11:31:55",
+  "link": "https://www.blocktempo.com/nvidia-board-subpoena-senate-banking-committee-huang-reinstatement-warren-timing/",
+  "title": "美國會擬傳喚輝達董事會：問清楚誰讓黃仁勳 11 天就回任 CEO？",
+  "excerpt": "參議院銀行委員會兩黨都想對輝達董事會發傳票，但時間點還沒定，可能要等到 2027 年民主黨接掌參院。國會想弄清",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "法規",
+   "美國"
+  ]
+ },
+ {
   "id": 569131,
   "date": "2026-12-06T11:21:51",
   "link": "https://www.blocktempo.com/maduro-capture-one-year-trial-immunity-hearing-venezuela-rodriguez-elections/",
@@ -6729,269 +6985,6 @@
    "AI",
    "即時新聞",
    "金融市場"
-  ]
- },
- {
-  "id": 563293,
-  "date": "2026-11-22T15:35:53",
-  "link": "https://www.blocktempo.com/california-bonta-nvidia-probe-criminal-civil-securities-law-china-chips/",
-  "title": "彭博：輝達若被認定誤導投資人，加州可能追討獲利並走刑事",
-  "excerpt": "加州檢察長在彭博專訪中透露，輝達調查的法律依據包含民事與刑事，核心是公司有沒有誤導投資人與大眾。他強調調查才剛",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "法規",
-   "美國"
-  ]
- },
- {
-  "id": 563319,
-  "date": "2026-11-22T15:29:54",
-  "link": "https://www.blocktempo.com/public-companies-sold-108247-bitcoin-miners-ai-pivot/",
-  "title": "上市公司今年倒貨逾 10 萬枚比特幣：礦企 MARA、Riot 就佔過半",
-  "excerpt": "今年以來 14 家上市公司倒出 108,247 枚比特幣、約 80.8 億美元，11 家為礦企，MARA 與",
-  "category": "挖礦",
-  "tags": [
-   "即時新聞",
-   "挖礦",
-   "比特幣"
-  ]
- },
- {
-  "id": 563354,
-  "date": "2026-11-22T14:26:29",
-  "link": "https://www.blocktempo.com/apple-removes-andarium-android-iphone-app-store-sideload-github-altstore/",
-  "title": "讓 iPhone 跑安卓的開源模擬器，被 App Store 下架了",
-  "excerpt": "蘋果審核指南允許復古主機與 PC 模擬器，卻以「複製安卓作業系統」為由，撤下上架約 32 小時的開源 App",
-  "category": "技術",
-  "tags": [
-   "即時新聞",
-   "技術"
-  ]
- },
- {
-  "id": 563425,
-  "date": "2026-11-22T14:17:38",
-  "link": "https://www.blocktempo.com/taiwan-full-short-selling-ban-takes-effect-pce-thanksgiving-looms/",
-  "title": "限空令 3.0 明上路，擋得住台股賣壓嗎？小心 PCE 與感恩節波動",
-  "excerpt": "金管會宣布自 11 月 23 日起全面禁止平盤以下放空，但週五放空只有約 35 億元，融資減少與自營商避險賣超",
-  "category": "台灣",
-  "tags": [
-   "台灣",
-   "市場分析",
-   "金融市場"
-  ]
- },
- {
-  "id": 563419,
-  "date": "2026-11-22T14:01:00",
-  "link": "https://www.blocktempo.com/trump-iran-permanent-deal-bahrain-attack-vance-incompetent-president-nuclear/",
-  "title": "川普喊跟伊朗簽「永久協議」：就算換無能總統，也不准擁核武",
-  "excerpt": "川普 21 日表示，要與伊朗談成「永久」協議，讓未來的「無能總統」也推翻不了，但他 11 月 12 日才說不需",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 563405,
-  "date": "2026-11-22T13:42:04",
-  "link": "https://www.blocktempo.com/justin-sun-prize-riemann-hypothesis-200-million-reward-math-research/",
-  "title": "孫宇晨獎擬提供 200 萬美元獎勵黎曼猜想兩項研究成果，推動 AI 數學研究創新",
-  "excerpt": "孫宇晨獎（The Justin Sun Prize）官方釋出公告，宣佈針對黎曼猜想的兩項研究成果，擬分別提供",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 563375,
-  "date": "2026-11-22T12:42:59",
-  "link": "https://www.blocktempo.com/trump-democrats-credit-card-rate-cap-10-percent/",
-  "title": "川普說願與民主黨合作，把信用卡利率上限壓到 10%",
-  "excerpt": "美國總統川普表態願與民主黨合作，推動信用卡利率上限設為 10%，民主黨參議員華倫隨即響應，兩黨在新國會開議前罕",
-  "category": "美國",
-  "tags": [
-   "即時新聞",
-   "美國",
-   "銀行"
-  ]
- },
- {
-  "id": 563313,
-  "date": "2026-11-22T12:23:42",
-  "link": "https://www.blocktempo.com/us-prediction-market-insider-trading-whistleblower-bill-casten-lieu-doj-reward/",
-  "title": "美議員提預測市場內線交易法！吹哨者最高分 30% 罰金",
-  "excerpt": "美國民主黨眾議員 Sean Casten 與 Ted Lieu 提出《年預測市場內線交易監管法》，擬由司法部設",
-  "category": "預測市場",
-  "tags": [
-   "即時新聞",
-   "預測市場"
-  ]
- },
- {
-  "id": 563290,
-  "date": "2026-11-22T11:42:42",
-  "link": "https://www.blocktempo.com/nvidia-sec-probe-crypto-mining-disclosure-fine-shareholder-lawsuit-settlement/",
-  "title": "SEC 查輝達不是第一次：2017 季報沒寫挖礦營收，後來發生什麼？",
-  "excerpt": "SEC 上次查輝達，是因為 2017 年挖礦熱推高遊戲顯示卡營收，季報卻沒寫清楚；五年後輝達繳了 550 萬美",
-  "category": "挖礦",
-  "tags": [
-   "挖礦",
-   "法規",
-   "美國"
-  ]
- },
- {
-  "id": 563314,
-  "date": "2026-11-22T11:18:36",
-  "link": "https://www.blocktempo.com/arthur-hayes-bitcoin-breaks-local-low-50000-real-test-nasdaq/",
-  "title": "Arthur Hayes：比特幣前低已失守，那指若續跌「將考驗 5 萬美元」",
-  "excerpt": "比特幣跌破前波局部低點，BitMEX 共同創辦人、Maelstrom 投資長 Arthur Hayes 直言，",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 563338,
-  "date": "2026-11-22T11:13:59",
-  "link": "https://www.blocktempo.com/tsmc-suspends-china-designers-advanced-orders-pending-us-export-license/",
-  "title": "台積電傳暫停中國客戶 16 奈米以下訂單，沒美國許可不能接",
-  "excerpt": "路透報導，台積電正暫停中國晶片設計商 16 奈米以下製程的訂單，除非客戶取得美國出口許可，僅 28 與 40",
-  "category": "中國",
-  "tags": [
-   "中國",
-   "管制"
-  ]
- },
- {
-  "id": 563342,
-  "date": "2026-11-22T11:01:08",
-  "link": "https://www.blocktempo.com/lean-mathlib-joint-statement-certifies-alpoge-riemann-hypothesis-proof-claude/",
-  "title": "黎曼猜想電腦驗證過關！Lean 社群聯合聲明：對正確性「有完全的信心」",
-  "excerpt": "Lean 與 Mathlib 社群 21 日發布聯合聲明，認證 Anthropic 數學家 Alpöge 與",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "技術"
-  ]
- },
- {
-  "id": 563300,
-  "date": "2026-11-22T10:51:24",
-  "link": "https://www.blocktempo.com/bitcoin-honeypot-bots-nonce-reuse-researchers-private-key-exposure/",
-  "title": "研究員故意留錯私鑰！比特幣機器人幾秒就上門搬錢",
-  "excerpt": "研究團隊刻意在比特幣與以太坊留下可預測的簽名錯誤，誘餌上鏈後比特幣網路上的自動化程式在一秒到幾秒內就上門搬錢。",
-  "category": "安全",
-  "tags": [
-   "安全"
-  ]
- },
- {
-  "id": 563283,
-  "date": "2026-11-22T10:23:41",
-  "link": "https://www.blocktempo.com/kraken-cad-pairs-bitcoin-mispricing-24250-executed-trades-stand-canada/",
-  "title": "比特幣打三折！Kraken 加幣盤 BTC 最低「錯價至 1.7 萬美元」，官方：成交有效",
-  "excerpt": "交易所 Kraken 的加幣交易對在 11 月 21 日出現約 14 小時錯價，BTC/CAD 最低 24,2",
-  "category": "交易所",
-  "tags": [
-   "交易所",
-   "即時新聞",
-   "比特幣"
-  ]
- },
- {
-  "id": 563277,
-  "date": "2026-11-22T09:56:33",
-  "link": "https://www.blocktempo.com/bitcoin-bounces-60k-ethereum-1680-nasdaq-crash-10-fear-11/",
-  "title": "比特幣反彈站上 6 萬、以太坊回 1,680 鎂！市場仍處極度恐懼",
-  "excerpt": "比特幣站回 6 萬美元，以太坊同步回穩至 1,683 美元，但上週五美股全面崩跌——那斯達克單日重挫 5.28",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 563200,
-  "date": "2026-11-21T16:42:05",
-  "link": "https://www.blocktempo.com/musk-previews-tesla-fsd-v15-wide-release-next-month/",
-  "title": "馬斯克預告特斯拉 FSD V15 將於下月廣泛推出！稱特斯拉 AI 已把訓練做進主模型",
-  "excerpt": "馬斯克預告，特斯拉完全自動輔助駕駛（FSD）V15 將在下個月廣泛推出，並稱特斯拉 AI 已把該做的訓練做進主",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563196,
-  "date": "2026-11-21T16:21:35",
-  "link": "https://www.blocktempo.com/chainflip-ethereum-vault-valid-signature-theft/",
-  "title": "Chainflip 以太坊金庫遭竊約 486 萬美元！有效簽章放行轉帳疑似私鑰失守",
-  "excerpt": "Onchain Lens 通報，Chainflip 以太坊金庫約 486 萬美元資產遭竊，轉出交易帶有有效聚合",
-  "category": "安全",
-  "tags": [
-   "安全"
-  ]
- },
- {
-  "id": 563183,
-  "date": "2026-11-21T15:59:00",
-  "link": "https://www.blocktempo.com/bitcoin-liquidation-heatmap-short-side-imbalance/",
-  "title": "比特幣上方空單風險堆積！多空比達 23.5 倍，觸及清算帶恐放大反彈力道",
-  "excerpt": "分析師 Darkfost 分享比特幣清算熱力圖，價格上方的空方數值約為下方多方的 23.5 倍。他認為，近期下",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 563179,
-  "date": "2026-11-21T15:46:01",
-  "link": "https://www.blocktempo.com/jon-ma-anthropic-half-net-worth-ai-stocks-bitcoin-hedge/",
-  "title": "半數身家押 Anthropic！Artemis 創辦人喊 ANT 衝上 10 兆美元市值，僅保留部分 BTC 避險",
-  "excerpt": "Artemis 共同創辦人 Jon Ma 自稱已把約半數個人淨資產配置在 Anthropic，並看好公司市值上",
-  "category": "Anthropic",
-  "tags": [
-   "Anthropic",
-   "比特幣"
-  ]
- },
- {
-  "id": 563174,
-  "date": "2026-11-21T15:26:55",
-  "link": "https://www.blocktempo.com/bitcoin-core-loupe-ai-node-stall-vulnerability-fix/",
-  "title": "AI 揪出比特幣節點漏洞！Bitcoin Core 完成修補，29.x 舊版不再更新",
-  "excerpt": "Spiral 的 AI 掃描工具 Project Loupe 找出 Bitcoin Core 中度漏洞，可能讓",
-  "category": "安全",
-  "tags": [
-   "安全",
-   "比特幣"
-  ]
- },
- {
-  "id": 563160,
-  "date": "2026-11-21T14:23:23",
-  "link": "https://www.blocktempo.com/aguilatrades-bitcoin-short-6-87m-account-10-21m/",
-  "title": "有人靠大跌賺錢！滾倉交易員 AguilaTrades 用 61 萬美元開空，10 天做到 1,021 萬",
-  "excerpt": "AguilaTrades 在比特幣跌勢中，一輪空單平倉淨利約 687 萬美元，帳戶資產達到 1,021 萬美元",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 563155,
-  "date": "2026-11-21T14:19:16",
-  "link": "https://www.blocktempo.com/hong-kong-virtual-asset-services-bill-four-categories-registration/",
-  "title": "香港擴大虛擬資產監管版圖！《2026 年虛擬資產服務法例》刊憲，交易、託管等四大業務全納證監會發牌",
-  "excerpt": "香港擬擴大虛擬資產服務牌照制度，將交易、提供意見、管理與託管四類業務納入；銀行及儲值支付工具持牌人提供相關服務",
-  "category": "法規",
-  "tags": [
-   "法規",
-   "管制"
   ]
  }
 ]
