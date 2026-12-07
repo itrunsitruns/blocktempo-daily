@@ -1,5 +1,276 @@
 [
  {
+  "id": 569681,
+  "date": "2026-12-07T23:41:05",
+  "link": "https://www.blocktempo.com/bitfinex-alpha-btc-futures-oi-one-year-high-bear-market/",
+  "title": "Bitfinex：比特幣期貨未平倉合約升至一年高位，強制拋售尚未結束",
+  "excerpt": "Bitfinex 最新 Alpha 報告指出，以比特幣計價的期貨未平倉合約升至一年高位，強制拋售尚未結束。虧損",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 569676,
+  "date": "2026-12-07T23:19:51",
+  "link": "https://www.blocktempo.com/us-stocks-open-nasdaq-chips-crypto-dec7-2026/",
+  "title": "美股開盤分歧：道瓊平盤、那斯達克跌逾 1%、費半跌逾 4%，美光、輝達拖累 AI 晶片股",
+  "excerpt": "台北時間 12 月 7 日晚上 11 時 08 分，美股正規盤開盤約 38 分鐘後，道瓊工業指數幾乎平盤，標普",
+  "category": "金融市場",
+  "tags": [
+   "金融市場"
+  ]
+ },
+ {
+  "id": 569672,
+  "date": "2026-12-07T23:13:38",
+  "link": "https://www.blocktempo.com/eli-ben-sasson-ecdsa-rumor-fresh-addresses-protocol-upgrade/",
+  "title": "StarkWare 執行長：ECDSA 弱點傳聞不必等量子電腦，建議把資金拆到新地址",
+  "excerpt": "StarkWare 執行長 Eli Ben-Sasson 於台北時間 12 月 7 日晚上 10 時 30 分",
+  "category": "安全",
+  "tags": [
+   "安全"
+  ]
+ },
+ {
+  "id": 569664,
+  "date": "2026-12-07T22:38:37",
+  "link": "https://www.blocktempo.com/nhn-cloud-gwangju-ai-datacenter-nvidia-gpu-driver-breach/",
+  "title": "韓國雲端業者 NHN Cloud 證實光州 AI 資料中心遭駭！攻擊走輝達 GPU 驅動漏洞",
+  "excerpt": "NHN Cloud 於台北時間 12 月 6 日晚上 10 時 30 分公布資安侵害公告，確認雲端服務遭外部未",
+  "category": "安全",
+  "tags": [
+   "安全"
+  ]
+ },
+ {
+  "id": 569659,
+  "date": "2026-12-07T22:10:16",
+  "link": "https://www.blocktempo.com/bitmine-eth-holdings-4-99-percent-8623-week-dec7/",
+  "title": "Bitmine 上週續買 8,623 枚 ETH！總持倉占以太坊供應量 4.99%",
+  "excerpt": "Bitmine 於台北時間 12 月 7 日晚上 9 時 30 分公布金庫週報，截至美國東部時間 12 月 6",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 569652,
+  "date": "2026-12-07T21:55:04",
+  "link": "https://www.blocktempo.com/deutsche-bank-bitcoin-quantum-not-only-problem-fed-etf/",
+  "title": "德銀：量子恐慌不是唯一壓力，比特幣要先站回 4.8 萬",
+  "excerpt": "德意志銀行研究分析師 Marion Laboure 領銜團隊於台北時間 12 月 7 日指出，比特幣這輪賣壓的",
+  "category": "市場分析",
+  "tags": [
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 569643,
+  "date": "2026-12-07T21:42:12",
+  "link": "https://www.blocktempo.com/strategy-buys-500-bitcoin-repurchases-strc-holdings-853000/",
+  "title": "Strategy 再買 500 枚比特幣！總持倉來到 85.3 萬枚",
+  "excerpt": "Strategy（前 MicroStrategy）於台北時間 12 月 7 日公布週報，在 11 月 30 日",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 569629,
+  "date": "2026-12-07T21:29:37",
+  "link": "https://www.blocktempo.com/morgan-stanley-wilson-fed-clearing-event-buy-the-dip/",
+  "title": "摩根士丹利：12 月 FOMC 為年底最後出清關卡！延續看多半導體、AI 基礎設施與台積電、博通",
+  "excerpt": "摩根士丹利 Mike Wilson 團隊認為，本週聯準會會議是 2026 年最後一場不確定性出清事件，料朝偏多",
+  "category": "市場分析",
+  "tags": [
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 569624,
+  "date": "2026-12-07T21:13:24",
+  "link": "https://www.blocktempo.com/starkware-ceo-speculation-ecdlp-n-cuberoot-ai-rumor/",
+  "title": "StarkWare 執行長推測：AI 實驗室或找到橢圓曲線離散對數攻擊，標準曲線約需 2^85 次運算",
+  "excerpt": "StarkWare 執行長 Eli Ben-Sasson 台北時間 12 月 7 日推測：他相信人工智慧實驗室",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "獨立觀點"
+  ]
+ },
+ {
+  "id": 569619,
+  "date": "2026-12-07T20:57:12",
+  "link": "https://www.blocktempo.com/slowmist-docsend-phishing-fake-ledger-trezor-mnemonics/",
+  "title": "慢霧揭假 DocSend 釣魚鏈！仿冒 Ledger 與 Trezor 錢包藉 Telegram 外傳助記詞",
+  "excerpt": "慢霧（SlowMist）台北時間 12 月 7 日公布威脅情報：合法 DocSend 文件頁被嵌「查看受限」提",
+  "category": "安全",
+  "tags": [
+   "安全"
+  ]
+ },
+ {
+  "id": 569614,
+  "date": "2026-12-07T20:47:33",
+  "link": "https://www.blocktempo.com/brooklyn-chef-jacky-liang-subway-death-gofundme/",
+  "title": "華裔廚師梁傑財紐約地鐵遭毆身亡！家屬募款逾 480 萬美元，蘇姿丰、阿克曼也捐了",
+  "excerpt": "華裔廚師梁傑財感恩節前夕在紐約地鐵遭毆，十二月四日不治。表弟發起的 GoFundMe 截至今晚已募得約 480",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569609,
+  "date": "2026-12-07T20:30:56",
+  "link": "https://www.blocktempo.com/dwf-labs-btc-tracks-2018-midterm-perp-driven-selloff/",
+  "title": "DWF Labs 週報：比特幣隱含波動率創歷史新高，現貨 ETF 連六週流出近百億美元",
+  "excerpt": "DWF Labs 最新市場週報寫道，比特幣上週跌兩成、美股幾乎沒動，選後一個月跌幅約四成、已貼近 2018 年",
+  "category": "市場分析",
+  "tags": [
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 569604,
+  "date": "2026-12-07T20:10:44",
+  "link": "https://www.blocktempo.com/tesla-spacex-terminate-merger-talks-special-committee-dissolved/",
+  "title": "特斯拉與 SpaceX 終止合併談判！特斯拉特別委員會解散，盤前一度跌逾 10%",
+  "excerpt": "特斯拉向美國證券交易委員會提交 8-K，宣布與 SpaceX 終止潛在合併討論，特斯拉特別委員會已解散。那斯達",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 569567,
+  "date": "2026-12-07T19:30:16",
+  "link": "https://www.blocktempo.com/uk-tokenized-securities-framework-fca-boe-roadmap-2028/",
+  "title": "英國代幣化證券監管拍板！FCA 與央行 2028 年中定案",
+  "excerpt": "英國 FCA 與英格蘭銀行公布涵蓋 18 項措施的代幣化路線圖，2028 年中推出接近最終版的監理框架、202",
+  "category": "歐洲",
+  "tags": [
+   "即時新聞",
+   "歐洲",
+   "法規"
+  ]
+ },
+ {
+  "id": 569560,
+  "date": "2026-12-07T19:02:35",
+  "link": "https://www.blocktempo.com/dormant-bitcoin-wakes-kairos-exchange-share/",
+  "title": "沉睡 7 年以上的比特幣 4.3 萬枚甦醒，僅 9.7% 流入交易所",
+  "excerpt": "Kairos Research 統計，12 月 3 日 以來沉睡 7 年以上的比特幣有 43,079 枚（約",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 569559,
+  "date": "2026-12-07T19:02:20",
+  "link": "https://www.blocktempo.com/smarter-web-sells-805-bitcoin-repays-coinbase-h100-liquidated/",
+  "title": "英國最大比特幣財庫公司賣 805 枚還清信貸，瑞典 H100 遭強平",
+  "excerpt": "英國 The Smarter Web Company 賣出 805 枚比特幣還清信貸，均價約為成本的 34%。",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 569555,
+  "date": "2026-12-07T19:02:02",
+  "link": "https://www.blocktempo.com/shkreli-retracts-pbqp-proof-saylor-winklevoss-bitcoin-quantum/",
+  "title": "製藥哥改口：P=BQP 證明沒人看過應忽略，Saylor、Wood 接連表態",
+  "excerpt": "上週稱 OpenAI 證明 P=BQP 的 Martin Shkreli 改口，說證明出自非員工的數學家、沒人",
+  "category": "比特幣",
+  "tags": [
+   "比特幣"
+  ]
+ },
+ {
+  "id": 569518,
+  "date": "2026-12-07T16:23:19",
+  "link": "https://www.blocktempo.com/doj-probes-alice-huang-foreign-agent-taiwan-server-diversion/",
+  "title": "美司法部查黃樂是否為外國代理人，經濟部證實與美共同打擊犯罪",
+  "excerpt": "CBS News 報導，美國司法部正調查前 Megaspeed 高層黃樂是否為未登記的外國政府代理人，這與出口",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 569505,
+  "date": "2026-12-07T13:40:00",
+  "link": "https://www.blocktempo.com/elon-musk-tim-pool-show-bitcoin-safe-superintelligence-tsunami-labor-future/",
+  "title": "馬斯克：比特幣很安全，但超級智慧將終結人類勞動",
+  "excerpt": "比特幣真的會被超級智慧破解嗎？馬斯克在《Tim Pool Show》上給出定心丸：比特幣很安全，調高金鑰位數就",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 569502,
+  "date": "2026-12-07T13:39:50",
+  "link": "https://www.blocktempo.com/sam-altman-a16z-podcast-singularity-ai-speed-limit-post-quantum-crypto-rsa/",
+  "title": "Sam Altman 驚人預測：AI 將把千年文明壓縮排一年，人類恐淪為「快樂寵物」？",
+  "excerpt": "Sam Altman 在 a16z 播客中警告，AI 數學能力將顛覆現有加密體系，並主張為 AI 聰明程度設上",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 569471,
+  "date": "2026-12-07T12:52:32",
+  "link": "https://www.blocktempo.com/mnd-confirms-2027-expanded-reserve-training-davidson-window/",
+  "title": "國防部證實明年擴大教召：仍是 14 天，因應戴維斯窗口、12/9 開放查詢",
+  "excerpt": "國防部證實，2027 年教育召集的梯次與人數都會增加，但天數維持 14 天，沒有延長到 20 天的規劃。全動署",
+  "category": "台灣",
+  "tags": [
+   "台灣"
+  ]
+ },
+ {
+  "id": 569483,
+  "date": "2026-12-07T12:18:08",
+  "link": "https://www.blocktempo.com/mitrade-year-end-trading-contest-prize-pool-ranked-return-rate/",
+  "title": "Mitrade 年終交易盛典：獎池最高 5 萬美元，前 200 名都有獎！規則辦法速看",
+  "excerpt": "Mitrade 舉辦的「年終交易盛典」交易比賽開放報名；獎池依全體累計交易量分四檔，前 200 名除了分現金，",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 569461,
+  "date": "2026-12-07T12:09:20",
+  "link": "https://www.blocktempo.com/chinese-founders-silicon-valley-scale-ai-notion-cognition-2026-generation-shift/",
+  "title": "矽谷華人新世代上桌：19歲退學、28歲掌Meta AI，改寫遊戲規則",
+  "excerpt": "從 MIT 退學的 Alexandr Wang 28 歲掌舵 Meta 超級智慧實驗室，Lucy Guo 身家",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 569464,
+  "date": "2026-12-07T12:04:52",
+  "link": "https://www.blocktempo.com/satya-nadella-ai-two-frontiers-economic-utility-cost-outcome-enterprise-five-steps/",
+  "title": "微軟CEO納德拉：企業別再追最強模型，先問這項任務值多少智慧",
+  "excerpt": "當全產業都在比誰的模型更聰明，納德拉把問題換了一個問法：這項任務，究竟值得投入多少智慧？他認為企業真正的戰場不",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
   "id": 567518,
   "date": "2026-12-07T11:07:08",
   "link": "https://www.blocktempo.com/nvidia-israel-ai-factories-blackwell-rubin-gpus-huang-reinstatement-timing/",
@@ -6764,274 +7035,6 @@
   "category": "法規",
   "tags": [
    "法規"
-  ]
- },
- {
-  "id": 563996,
-  "date": "2026-11-24T09:22:55",
-  "link": "https://www.blocktempo.com/grayscale-2x-leveraged-zcash-etf-zecx-debut-tumble/",
-  "title": "首檔 2 倍槓桿 Zcash ETF 掛牌！灰度 ZECX 首日跌 13%",
-  "excerpt": "灰度旗下首檔 2 倍槓桿 Zcash ETF（ZECX）11 月 23 日掛牌 NYSE Arca，上市首日即",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 564004,
-  "date": "2026-11-24T09:22:36",
-  "link": "https://www.blocktempo.com/japan-crypto-tax-audit-crackdown-overseas-data-2027/",
-  "title": "追出 39 億日圓漏報！日本加密稅稽查升級、緊盯海外交易",
-  "excerpt": "東京國稅局在前一個財年查核 91 件加密資產案件，追出超過 39 億日圓（約 2,460 萬美元）未申報所得、",
-  "category": "稅務",
-  "tags": [
-   "稅務"
-  ]
- },
- {
-  "id": 564026,
-  "date": "2026-11-24T09:22:19",
-  "link": "https://www.blocktempo.com/ethereum-foundation-pqai-post-quantum-post-ai-security-team/",
-  "title": "以太坊後量子大改版啟動！安全團隊翻倍備戰 AI 與量子威脅",
-  "excerpt": "以太坊基金會宣布協議安全團隊規模翻倍，全力推進代號 PQAI 的後量子、後 AI 大改版。基金會研究員 Kev",
-  "category": "以太坊",
-  "tags": [
-   "以太坊"
-  ]
- },
- {
-  "id": 564030,
-  "date": "2026-11-24T09:16:03",
-  "link": "https://www.blocktempo.com/jensen-huang-returns-nvidia-taiwan-stocks-nearly-500-limit-up/",
-  "title": "黃仁勳回任輝達，台股早盤近 500 家漲停，台積電排隊買不到",
-  "excerpt": "輝達宣布黃仁勳回任執行長後，台股 24 日早盤盤中暴漲，自由財經統計 497 家上市櫃公司漲停，指數漲 3,3",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
-  ]
- },
- {
-  "id": 563950,
-  "date": "2026-11-24T01:53:20",
-  "link": "https://www.blocktempo.com/ark-invest-withdraws-two-crypto-etf-applications-bear-market/",
-  "title": "女股神不玩了！ARK Invest 撤回兩檔加密 ETF 申請",
-  "excerpt": "Cathie Wood 領軍的 ARK Invest 撤回 1 月提出的兩檔加密 ETF 申請，一檔追蹤 Co",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 563939,
-  "date": "2026-11-24T01:51:27",
-  "link": "https://www.blocktempo.com/trump-huang-red-bra-meme-nvidia-return/",
-  "title": "川普曬黃仁勳「遇刺揮拳」合成梗圖慶回歸！手抓紅色內衣、背景換輝達黑旗",
-  "excerpt": "川普在黃仁勳正式回任輝達後，於 Truth Social 分享一張以自己遇刺名照為原型的合成圖。圖中主角換成黃",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563935,
-  "date": "2026-11-24T00:30:06",
-  "link": "https://www.blocktempo.com/nvidia-trillion-market-cap-gain-bitcoin-huang-return/",
-  "title": "黃仁勳回歸後輝達股價飆升 34%！一日增量抵八成比特幣市值",
-  "excerpt": "黃仁勳正式回任後，輝達在美股 11 月 23 日盤中大漲近 34%，市值回到約 4.06 兆美元。相較前一交易",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563909,
-  "date": "2026-11-23T23:33:35",
-  "link": "https://www.blocktempo.com/okx-ice-launch-tokenized-us-stocks-venue-despite-issuer-objections/",
-  "title": "無視 67 家企業反對！OKX、ICE 代幣化美股平台正式開跑",
-  "excerpt": "紐交所母公司 ICE 與 OKX 合資的 OKXICE 週一正式上線，首批 113 檔代幣化美股與 ETF 將",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 563914,
-  "date": "2026-11-23T23:32:10",
-  "link": "https://www.blocktempo.com/american-bitcoin-abtc-falconx-150m-bitcoin-backed-credit-line/",
-  "title": "不賣幣改抵押借錢！川普家族礦企 ABTC 取得 1.5 億美元信貸",
-  "excerpt": "川普家族關聯礦企 American Bitcoin 取得 FalconX 提供的 1.5 億美元信用額度，以自",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 563905,
-  "date": "2026-11-23T22:51:25",
-  "link": "https://www.blocktempo.com/us-stocks-rally-nvidia-jensen-huang-reinstated-nov23/",
-  "title": "黃仁勳回歸 Nvidia 帶動美股狂飆！那指漲 6.54%、輝達噴漲 29%，AI 雲端與半導體股同步走高",
-  "excerpt": "美股 11 月 23 日開盤大幅走高，道瓊漲逾 1,100 點、那斯達克綜合指數漲約 6.54%，科技與半導體",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563899,
-  "date": "2026-11-23T22:41:44",
-  "link": "https://www.blocktempo.com/bitcoin-63000-ethereum-1800-short-liquidations-nov23/",
-  "title": "比特幣衝破 6.4 萬、以太坊站上 1,800 美元！全網 1 小時空單爆倉 2.87 億",
-  "excerpt": "比特幣 11 月 23 日晚間急拉突破 6.4 萬美元，以太幣也站上 1,800 美元。CoinGlass 截",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 563888,
-  "date": "2026-11-23T22:12:06",
-  "link": "https://www.blocktempo.com/nvidia-board-reinstates-jensen-huang-as-ceo/",
-  "title": "重磅回歸！Nvidia 董事會恢復黃仁勳 CEO 暨董事職務，確認徵詢美國政府後無國安風險",
-  "excerpt": "AI 晶片霸主輝達（NVIDIA）接班風波迎來戲劇性大逆轉！據輝達官方新聞稿，董事會於 2026 年 11 月",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563883,
-  "date": "2026-11-23T21:56:11",
-  "link": "https://www.blocktempo.com/bitmine-eth-treasury-staking-nov23-2026/",
-  "title": "Bitmine 再買 7,819 枚 ETH！總持倉突破 608 萬枚，86% 質押賺取 2.45 億鎂年化收益",
-  "excerpt": "Bitmine 的以太幣持倉增至 608.56 萬枚，占全網供應量約 4.98%，逼近 5% 目標。其中約 8",
-  "category": "以太坊",
-  "tags": [
-   "以太坊"
-  ]
- },
- {
-  "id": 563877,
-  "date": "2026-11-23T21:41:21",
-  "link": "https://www.blocktempo.com/strategy-457-bitcoin-strc-buyback-cash-reallocation/",
-  "title": "Strategy 掃貨 457 枚比特幣、另花 2.118 億美元回購 STRC！總持倉破 85.1 萬枚",
-  "excerpt": "Strategy 上週以 2,960 萬美元購入 457 枚比特幣，同期花費 2.118 億美元回購 STRC",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 563866,
-  "date": "2026-11-23T21:34:28",
-  "link": "https://www.blocktempo.com/korea-sky-usds-trading-caution-deposit-suspension-stusds-risk/",
-  "title": "韓國交易所全面警戒 Sky Protocol！Upbit、Bithumb 與 Coinone 暫停 SKY 與 USDS 入金，嚴審 stUSDS 壞帳隱憂",
-  "excerpt": "韓國 Upbit、Bithumb 與 Coinone 將 SKY、USDS 列為交易警示資產，並暫停入金。Co",
-  "category": "交易所",
-  "tags": [
-   "交易所",
-   "穩定幣"
-  ]
- },
- {
-  "id": 563856,
-  "date": "2026-11-23T21:23:00",
-  "link": "https://www.blocktempo.com/arm-rene-haas-2033-nvidia-succession-jensen-huang-return/",
-  "title": "Nvidia 最熱接班人 Rene Haas 宣布留在 Arm！輝達只能讓黃仁勳回歸？",
-  "excerpt": "輝達執行長熱門接班人 Rene Haas 與 Arm 的新協議延長至 2033 年，並將從 12 月 1 日起",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 563850,
-  "date": "2026-11-23T20:50:09",
-  "link": "https://www.blocktempo.com/parmy-olson-anthropic-seven-founders-groupthink-voting-control/",
-  "title": "Anthropic 七位創辦人緊握 50.1% 投票權！身家各達 200 億美元，彭博警告「集體掌權」恐陷團體迷思",
-  "excerpt": "Anthropic 上市後，七位共同創辦人透過一類特殊股票掌握 50.1% 股東投票權，個人財富也各約 200",
-  "category": "Anthropic",
-  "tags": [
-   "Anthropic"
-  ]
- },
- {
-  "id": 563844,
-  "date": "2026-11-23T20:41:48",
-  "link": "https://www.blocktempo.com/us-stock-futures-rebound-goltermann-warns-further-selling/",
-  "title": "美股週一盤前強彈！輝達大漲逾 8%、那指期貨升 3.6%，凱投宏觀警告：恐只是「死貓跳」",
-  "excerpt": "美股上週重挫後，週一盤前科技股反彈，輝達與 CoreWeave 漲逾 8%，那斯達克 100 期貨上漲 3.6",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
-  ]
- },
- {
-  "id": 563797,
-  "date": "2026-11-23T18:15:09",
-  "link": "https://www.blocktempo.com/spot-bitcoin-etf-outflows-fourth-week-ibit-liquidation/",
-  "title": "比特幣 ETF 上週失血 17.9 億美元，連 4 週淨流出",
-  "excerpt": "美國現貨比特幣 ETF 上週淨流出約 17.9 億美元，是 6 月 26 日當週以來最大單週失血，也是連續第",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 563804,
-  "date": "2026-11-23T18:15:02",
-  "link": "https://www.blocktempo.com/tether-gold-bitcoin-slump-usdt-depeg-reserve-risk/",
-  "title": "黃金、比特幣雙殺！USDT 儲備緩衝拉警報，脫錨危機重演？",
-  "excerpt": "Tether 非現金儲備隨黃金與比特幣重挫而縮水，標普給出最低評級，市場對 USDT 錨定的疑慮再度升溫。 （",
-  "category": "穩定幣",
-  "tags": [
-   "穩定幣"
-  ]
- },
- {
-  "id": 563801,
-  "date": "2026-11-23T18:14:56",
-  "link": "https://www.blocktempo.com/goldman-samsung-sk-hynix-dram-nand-hbm-price-2028/",
-  "title": "高盛砍三星、SK海力士目標價：記憶體2027仍缺、2028恐轉跌",
-  "excerpt": "高盛上調2027年HBM市場規模至2,000億美元，卻同步下修三星與SK海力士目標價，直言2028年常規記憶體",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 563784,
-  "date": "2026-11-23T17:20:13",
-  "link": "https://www.blocktempo.com/moldyroost-malvertising-one-tap-iphone-wallet-seed-theft/",
-  "title": "點一下廣告就中毒，MoldyRoost 專偷錢包助記詞",
-  "excerpt": "資安公司 Confiant 揭露代號 MoldyRoost 的惡意廣告活動：iPhone 使用者只要點一下廣告",
-  "category": "安全",
-  "tags": [
-   "安全"
-  ]
- },
- {
-  "id": 563780,
-  "date": "2026-11-23T17:20:02",
-  "link": "https://www.blocktempo.com/gold-silver-selloff-9-5-percent-week-td-securities-commerzbank-rebound-window/",
-  "title": "金價單週暴跌9.5% 兩大投行：超賣極端、短線反彈視窗開啟",
-  "excerpt": "黃金單週重挫約9.5%，白銀跌逾15%，雙雙創下14個月低點。德國商業銀行與道明證券同步指出，金銀相對強弱指數",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 563768,
-  "date": "2026-11-23T16:38:37",
-  "link": "https://www.blocktempo.com/four-pillars-token-buyback-burn-accrual-yield-dilution-83-tokens-study/",
-  "title": "回購銷毀真能拉盤？83 個代幣實測：76% 返還被稀釋吞沒",
-  "excerpt": "回購銷毀被視為拉盤神器，但 Four Pillars 量化 83 個主流代幣後發現，多數返還收益被代幣解鎖與通",
-  "category": "defi",
-  "tags": [
-   "defi"
   ]
  }
 ]
