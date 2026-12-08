@@ -1,5 +1,230 @@
 [
  {
+  "id": 570146,
+  "date": "2026-12-09T02:42:33",
+  "link": "https://www.blocktempo.com/anthropic-claude-usage-policy-cyber-safeguards-cryptanalysis/",
+  "title": "Anthropic 禁止用 Claude 開發破解密碼學方法！新防護已在 Opus 5.5、Fable 5.2 與 Mythos 5.2 上線",
+  "excerpt": "Anthropic 於美西時間 12 月 8 日（台北時間 12 月 9 日）在官方更新日誌宣布，擴大網路安全",
+  "category": "Anthropic",
+  "tags": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": 570125,
+  "date": "2026-12-09T01:48:22",
+  "link": "https://www.blocktempo.com/google-nano-banana-3-image-model-layers-svg/",
+  "title": "Google 推出新一代圖像模型 Nano Banana 3！支援精準物件編輯與最高 8K 輸出",
+  "excerpt": "Google 於美西時間 12 月 8 日（台北時間 12 月 9 日）推出圖像生成模型 Nano Banan",
+  "category": "Google",
+  "tags": [
+   "Google"
+  ]
+ },
+ {
+  "id": 570121,
+  "date": "2026-12-09T01:38:16",
+  "link": "https://www.blocktempo.com/near-accelerates-hybrid-consensus-q1-2027-ml-dsa/",
+  "title": "NEAR Protocol 提前抗量子時程！2027 Q1 推混合共識 nearcore 2.16，2 月初主網上線",
+  "excerpt": "NEAR Protocol 於台北時間 12 月 9 日凌晨約 0 時 45 分在官方 X 宣布，因應 NSA",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 570108,
+  "date": "2026-12-09T01:07:51",
+  "link": "https://www.blocktempo.com/bis-bulletin-stablecoins-foreign-capital-inflow-dollar-treasury-bill-yields/",
+  "title": "《温宏駿穩定幣新金融-28》BIS 說穿了一件事：穩定幣其實是「外資」？",
+  "excerpt": "國際清算銀行（BIS）12 月 3 日發布第 141 號公報，指出穩定幣資金流入會壓低美國短期國庫券殖利率、同",
+  "category": "穩定幣",
+  "tags": [
+   "穩定幣",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 570106,
+  "date": "2026-12-09T01:01:04",
+  "link": "https://www.blocktempo.com/dol-finalizes-401k-fiduciary-duties-safe-harbor-rule/",
+  "title": "美國勞工部公布 401(k) 退休投資最終規則！建六因素安全港，逾 9,000 萬人選單迎另類資產",
+  "excerpt": "美國勞工部於台北時間 12 月 8 日拍板最終規則，為逾 9,000 萬名 401(k) 參與者所屬計畫的受託",
+  "category": "法規",
+  "tags": [
+   "法規",
+   "美國"
+  ]
+ },
+ {
+  "id": 570096,
+  "date": "2026-12-09T00:01:53",
+  "link": "https://www.blocktempo.com/sec-proposes-broker-dealer-financial-responsibility-rules-crypto/",
+  "title": "SEC 擬修經紀商財務責任規則：合規穩定幣淨資本折扣看 2%、合格現貨商品沿用 20%",
+  "excerpt": "美國證券交易委員會（SEC）於台北時間 12 月 8 日提出修訂案，要把經紀交易商的淨資本、客戶資產保護與帳冊",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 570092,
+  "date": "2026-12-08T23:56:39",
+  "link": "https://www.blocktempo.com/iif-global-debt-monitor-372-trillion-ai-capital-competition/",
+  "title": "國際金融協會 IIF：全球債務前三季增加 16 兆至 372 兆美元，美中與 AI 搶資本",
+  "excerpt": "國際金融協會（IIF）於台北時間 12 月 8 日更新《全球債務監測》，指 2026 年前三季全球債務增加逾",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 570079,
+  "date": "2026-12-08T22:44:12",
+  "link": "https://www.blocktempo.com/cht-security-7765-nov-2026-revenue-ai-cybersecurity/",
+  "title": "中華資安（7765）11 月營收 2.32 億元年增 30%！AI 代理攻擊升溫帶動資安需求",
+  "excerpt": "中華資安國際（7765）公布 2026 年 11 月合併營收 2.32 億元、年增約 30%；公司指出，人工智",
+  "category": "台灣",
+  "tags": [
+   "台灣"
+  ]
+ },
+ {
+  "id": 570070,
+  "date": "2026-12-08T22:36:09",
+  "link": "https://www.blocktempo.com/galaxy-ubs-referral-spot-crypto-etp-conversion/",
+  "title": "Galaxy Digital 助瑞銀美國客戶：直持比特幣可轉現貨加密 ETP",
+  "excerpt": "Galaxy Digital 於台北時間 12 月 8 日宣布與瑞銀（UBS）合作，美國合格財富管理客戶可經轉",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 570065,
+  "date": "2026-12-08T21:19:39",
+  "link": "https://www.blocktempo.com/tether-strategic-investment-ethena-usdte-xaut-defi/",
+  "title": "Tether 戰略投資 Ethena！一年內可選取得最多 3% 代幣",
+  "excerpt": "Ethena 於台北時間 12 月 8 日宣布獲穩定幣發行商 Tether 戰略投資，並擴大 USD₮、USA",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 570061,
+  "date": "2026-12-08T21:02:35",
+  "link": "https://www.blocktempo.com/ethereum-pq-devnet-2-launches-65536-validators-leanxmss/",
+  "title": "以太坊抗量子開發網 pq-devnet-2 上線！6.5 萬驗證者改簽 leanXMSS",
+  "excerpt": "以太坊抗量子開發網 pq-devnet-2 已於 12 月 8 日上線，從創世區塊起改用雜湊式簽名 leanX",
+  "category": "以太坊",
+  "tags": [
+   "以太坊"
+  ]
+ },
+ {
+  "id": 570042,
+  "date": "2026-12-08T20:23:41",
+  "link": "https://www.blocktempo.com/timiraos-fed-hike-how-much-more-dots-january/",
+  "title": "聯準會傳聲筒：本週料 Fed 升息 1 碼，焦點轉向「明年還要再升多少」",
+  "excerpt": "《華爾街日報》記者、素有「聯準會傳聲筒」之稱的 Timiraos 指出，聯準會官員本週三料升息 1 碼（25",
+  "category": "獨立觀點",
+  "tags": [
+   "獨立觀點",
+   "美國"
+  ]
+ },
+ {
+  "id": 570037,
+  "date": "2026-12-08T20:15:03",
+  "link": "https://www.blocktempo.com/eu-proposes-kucoin-transaction-ban-22nd-russia-sanctions/",
+  "title": "路透：歐盟執委會擬在第 22 輪對俄制裁中對 KuCoin 祭出交易禁令",
+  "excerpt": "路透取得的提案文件顯示，歐盟執委會擬在第 22 輪對俄制裁草案中，對加密貨幣交易所 KuCoin 祭出交易禁令",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "歐洲",
+   "法規"
+  ]
+ },
+ {
+  "id": 570032,
+  "date": "2026-12-08T20:04:24",
+  "link": "https://www.blocktempo.com/bofa-raedler-ai-capex-peak-defensive-stocks/",
+  "title": "美銀：AI 資本支出高峰可能提前，建議轉向防禦股",
+  "excerpt": "美國銀行（Bank of America）歐洲股票策略主管雷德勒（Sebastian Raedler）在彭博電",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 570028,
+  "date": "2026-12-08T19:53:56",
+  "link": "https://www.blocktempo.com/wintermute-bitcoin-short-covering-rebound-cautious/",
+  "title": "Wintermute：比特幣反彈靠空頭回補，站回 5 萬與 ETF 轉流入前維持謹慎",
+  "excerpt": "做市商 Wintermute 於 12 月 7 日市場更新指出，比特幣上週大跌後週一反彈，但 24 小時約 5",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場",
+   "市場分析",
+   "投資分析"
+  ]
+ },
+ {
+  "id": 570010,
+  "date": "2026-12-08T18:01:30",
+  "link": "https://www.blocktempo.com/ring-child-actor-david-dorfman-house-counsel-questioned-jensen-huang/",
+  "title": "《七夜怪談》小男孩演員現在是美國國會律師，詰問黃仁勳好幾個小時",
+  "excerpt": "美國恐怖片《七夜怪談西洋篇》的童星 David Dorfman，現在是眾議院中共問題特設委員會的法律總顧問兼副",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "美國"
+  ]
+ },
+ {
+  "id": 569999,
+  "date": "2026-12-08T17:09:12",
+  "link": "https://www.blocktempo.com/seoul-civil-service-exam-top-scores-surge-ai-cheating-undetected/",
+  "title": "抓不到 AI 作弊？首爾公務員考試超高分暴增 16 倍",
+  "excerpt": "今年首爾市 7 級公務員考試，95 分以上的考生從 4 人增加到 65 人，應考人數只多 8.5%。首爾市議員",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "亞太"
+  ]
+ },
+ {
+  "id": 569984,
+  "date": "2026-12-08T16:24:32",
+  "link": "https://www.blocktempo.com/jpmorgan-fed-inflation-priority-unemployment-threshold-feroli-unanimous-rate-hike/",
+  "title": "摩根大通：失業率升破 4.5% 前，聯準會將「先升息壓住通膨」",
+  "excerpt": "美國 11 月非農就業減少 6,000 人，摩根大通美國市場情報團隊仍認為聯準會現階段把通膨擺在第一位。除非失",
+  "category": "央行",
+  "tags": [
+   "央行",
+   "美國",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 569976,
+  "date": "2026-12-08T15:53:06",
+  "link": "https://www.blocktempo.com/us-overnight-trading-first-night-thin-liquidity-nvidia-spread-widens/",
+  "title": "美股延長交易首日冷清：三分之一標普 500 成分股整晚沒買賣",
+  "excerpt": "美股夜盤延長第一晚，近三分之一標普 500 成分股整晚沒有成交，最熱門的輝達成交量也只有平常一天的 3.8%，",
+  "category": "美國",
+  "tags": [
+   "美國",
+   "金融市場"
+  ]
+ },
+ {
   "id": 569933,
   "date": "2026-12-08T15:08:08",
   "link": "https://www.blocktempo.com/tempo-post-quantum-readiness-group-28-firms-migration-q1-2027/",
@@ -6823,224 +7048,6 @@
   "category": "安全",
   "tags": [
    "安全"
-  ]
- },
- {
-  "id": 564503,
-  "date": "2026-11-25T09:11:52",
-  "link": "https://www.blocktempo.com/bitcoin-below-60k-etf-outflows-november-record-fear-13/",
-  "title": "比特幣再失守 6 萬美元！ETF 月流出創紀錄 47.1 億鎂，恐慌指數回升至 13 仍處極度恐慌",
-  "excerpt": "比特幣在短暫反彈至 6.45 萬美元後再度失守 6 萬美元防線，24 小時跌幅達 2.7%。美國現貨比特幣 E",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 564467,
-  "date": "2026-11-25T03:08:41",
-  "link": "https://www.blocktempo.com/korea-domestic-ico-whitepaper-disclosure-proposal/",
-  "title": "韓國擬重開境內 ICO！募資先交白皮書，交易所也負揭露責任",
-  "excerpt": "韓國金融委員會提出新法草案，擬開放境內 ICO，要求公開募資前申報白皮書，交易所也須公開上架資訊。發行團隊與高",
-  "category": "法規",
-  "tags": [
-   "法規"
-  ]
- },
- {
-  "id": 564451,
-  "date": "2026-11-25T01:55:23",
-  "link": "https://www.blocktempo.com/vaneck-sigel-bitcoin-bearish-positioning-dollar-policy/",
-  "title": "比特幣與那指相關性創四年新高！VanEck 主管：近期買家幾乎全被套，空單過度擁擠或讓賣壓隨時耗盡",
-  "excerpt": "VanEck 數位資產研究主管 Matthew Sigel 認為，比特幣近期買家幾乎都陷入帳面虧損，但衍生品部",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 564439,
-  "date": "2026-11-25T01:37:09",
-  "link": "https://www.blocktempo.com/fidelity-aave-link-uni-crypto-ira-trading/",
-  "title": "富達開放 AAVE、LINK 與 UNI 交易！Fidelity Crypto 與加密退休帳戶同步上架，支援資產增至 8 種",
-  "excerpt": "富達新增 AAVE、LINK 與 UNI 現貨交易，符合資格的加密 IRA 退休帳戶也能買賣。平台一般加密帳戶",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 564434,
-  "date": "2026-11-25T01:02:37",
-  "link": "https://www.blocktempo.com/ark-anthropic-two-day-buys-price-reference-drawdown/",
-  "title": "女股神越跌越買遭套牢？Anthropic 股價破發跌至 76 美元，ARK Invest 帳面浮虧 2800 萬鎂",
-  "excerpt": "ARK 旗下六檔 ETF 在 Anthropic 掛牌首兩個交易日合計買進約 164 萬股，隨後遇上股價破發。",
-  "category": "Anthropic",
-  "tags": [
-   "Anthropic"
-  ]
- },
- {
-  "id": 564430,
-  "date": "2026-11-25T00:46:33",
-  "link": "https://www.blocktempo.com/bill-ackman-fed-rate-hike-recession-three-percent-inflation/",
-  "title": "Bill Ackman 喊話聯準會放棄 2% 通膨執念！警告 12 月再升息恐釀經濟衰退，主張「3% 目標」才務實",
-  "excerpt": "Bill Ackman 警告，金融條件已明顯收緊，聯準會若繼續為了把通膨壓回 2% 而升息，恐把美國與全球經濟",
-  "category": "獨立觀點",
-  "tags": [
-   "獨立觀點"
-  ]
- },
- {
-  "id": 564418,
-  "date": "2026-11-24T23:42:09",
-  "link": "https://www.blocktempo.com/coldcard-seed-generation-postmortem-keylabs-review/",
-  "title": "Coldcard 製造商公布 18 頁檢討報告：承認五年韌體漏洞致私鑰可被重建，逾 8,600 個地址失血 1,778 枚 BTC",
-  "excerpt": "Coldcard 製造商 Coinkite 公布 18 頁檢討，承認種子生成缺陷潛伏逾 5 年。Galaxy",
-  "category": "安全",
-  "tags": [
-   "安全",
-   "錢包"
-  ]
- },
- {
-  "id": 564404,
-  "date": "2026-11-24T23:09:04",
-  "link": "https://www.blocktempo.com/us-market-open-anthropic-below-ipo-price-nov24-2026/",
-  "title": "Anthropic 正式破發！美股開盤後 AI 晶片股大跌、加密概念股同步承壓，比特幣險守 6 萬美元",
-  "excerpt": "美股開低後走勢分歧，道瓊盤中轉漲 0.47%，那斯達克仍跌 1.08%，費半跌幅達 5.80%。Anthrop",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
-  ]
- },
- {
-  "id": 564398,
-  "date": "2026-11-24T22:54:20",
-  "link": "https://www.blocktempo.com/moex-usdt-vat-december-2026/",
-  "title": "莫斯科交易所預定 12/1 開放加密交易！但 USDT 買家要支付 22% 增值稅",
-  "excerpt": "莫斯科交易所預定 12 月 1 日開放加密貨幣交易，USDT 買方卻將面臨額外 22% 增值稅。國家清算中心將",
-  "category": "其他國家",
-  "tags": [
-   "其他國家",
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 564393,
-  "date": "2026-11-24T22:45:35",
-  "link": "https://www.blocktempo.com/stripe-employee-tender-talks-200-billion-valuation/",
-  "title": "員工套現再開窗！Stripe 傳以逾 2,000 億美元估值洽談新一輪售股",
-  "excerpt": "Stripe 傳洽談新一輪員工售股，對應公司估值超過 2,000 億美元，交易可能在 2027 年初敲定。今年",
-  "category": "支付",
-  "tags": [
-   "支付"
-  ]
- },
- {
-  "id": 564389,
-  "date": "2026-11-24T22:41:25",
-  "link": "https://www.blocktempo.com/openai-anthropic-unreleased-models-safety-debate/",
-  "title": "最強 AI 恐不再對外公開？OpenAI 與 Anthropic 內部爆安全激辯，員工倡議「留作自用」或暫停訓練",
-  "excerpt": "Axios 引述逾 24 名知情人士指出，OpenAI 與 Anthropic 內部部分員工擔心，尚未公開的模",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "Anthropic",
-   "Openai"
-  ]
- },
- {
-  "id": 564377,
-  "date": "2026-11-24T22:01:20",
-  "link": "https://www.blocktempo.com/trader-ansem-bullpen-wallet-hacked-memecoin-dump-token-crash/",
-  "title": "Ansem 錢包遭駭！ 877 筆賣單搬走 200 萬美元，$ANSEM 血崩 39%",
-  "excerpt": "交易員 Ansem 的 Pump 錢包遭駭，鏈上一個被標記為他所有的錢包連續 877 筆賣單搬走約 200 萬",
-  "category": "安全",
-  "tags": [
-   "即時新聞",
-   "安全",
-   "市場分析"
-  ]
- },
- {
-  "id": 564373,
-  "date": "2026-11-24T21:58:48",
-  "link": "https://www.blocktempo.com/blackrock-hkd-fund-hkdap-subscriptions-hong-kong/",
-  "title": "貝萊德香港代幣化基金正式登場！開放零售與機構投資、規模達 1 億美元，支援港元穩定幣 HKDAP 申贖",
-  "excerpt": "貝萊德向香港零售與機構投資人開放港元數位流動性基金，截至 11 月 20 日管理資產為 1 億美元。基金同時提",
-  "category": "RWA",
-  "tags": [
-   "RWA"
-  ]
- },
- {
-  "id": 564362,
-  "date": "2026-11-24T21:37:00",
-  "link": "https://www.blocktempo.com/us-overcapacity-tariff-plan-china-eu-taiwan-2026/",
-  "title": "川普擬再加關稅！鎖定中歐日韓等 16 經濟體，台灣也在 301 調查名單",
-  "excerpt": "川普政府傳出正準備新一輪關稅，美國貿易代表最快本週公布針對中國、歐盟等 16 個經濟體的產能過剩調查結果。歐日",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 564337,
-  "date": "2026-11-24T21:35:40",
-  "link": "https://www.blocktempo.com/gta-6-review-american-underclass-hustle-simulator-lucia-jason-leonida/",
-  "title": "GTA 6 根本是「底層翻身模擬器」！單親媽媽、坐牢、信用破產、運毒養家..",
-  "excerpt": "注意，以下有劇透！《GTA 6》上市後不少玩家直言「非常不理解遊戲劇情」，開局女主角 Lucia 因為搶劫店入",
-  "category": "獨立觀點",
-  "tags": [
-   "獨立觀點",
-   "美國",
-   "遊戲"
-  ]
- },
- {
-  "id": 564357,
-  "date": "2026-11-24T21:26:25",
-  "link": "https://www.blocktempo.com/flop-testnet-launch-arthur-hayes-ai-inference/",
-  "title": "Arthur Hayes 親自操盤的 FLOP 測試網上線！讓 AI 代理用代幣買算力",
-  "excerpt": "Arthur Hayes 親自領導的 Flop Labs 已啟動 FLOP 測試網，先由六個創始驗證者出塊，功",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 564351,
-  "date": "2026-11-24T21:10:03",
-  "link": "https://www.blocktempo.com/dormant-bitcoin-address-audit-spending-2026/",
-  "title": "以為永遠遺失的比特幣竟復活了！近萬個休眠地址八年後重啟轉帳，累計轉出 24.5 萬枚 BTC",
-  "excerpt": "開發者 Quickben22 重查一份 2018 年的比特幣休眠地址名單，發現截至 11 月 11 日，已有",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 564345,
-  "date": "2026-11-24T21:01:44",
-  "link": "https://www.blocktempo.com/singapore-wong-megaspeed-chip-probe-alice-huang-departure/",
-  "title": "新加坡總理黃循財回應 Megaspeed 案：輝達晶片流向仍在調查，前 CEO 黃樂 2 月已離境",
-  "excerpt": "新加坡總理黃循財表示，Megaspeed 晶片流向的調查仍未結束，新方還需要美國提供境外資料。前執行長黃樂已於",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 564341,
-  "date": "2026-11-24T20:53:49",
-  "link": "https://www.blocktempo.com/bofa-hartnett-2027-soft-landing-ai-crypto-scenarios/",
-  "title": "美銀發布 2027 投資展望：標普 500 看「8,888 vs 6,666」雙劇本，明年春布局加密貨幣與半導體",
-  "excerpt": "美銀首席投資策略師 Michael Hartnett 以軟著陸作為 2027 年主要劇本，估全球股市可漲 4%",
-  "category": "市場分析",
-  "tags": [
-   "市場分析",
-   "投資分析"
   ]
  }
 ]
