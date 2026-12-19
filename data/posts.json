@@ -1,5 +1,197 @@
 [
  {
+  "id": 574763,
+  "date": "2026-12-19T01:46:29",
+  "link": "https://www.blocktempo.com/google-gemini-helium-default-gemini-agent/",
+  "title": "Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini agent 預設模型",
+  "excerpt": "Google 推出新模型 Gemini Helium，在預設思考設定下追平上一代 Gemini Hydroge",
+  "category": "Google",
+  "tags": [
+   "Google"
+  ]
+ },
+ {
+  "id": 574737,
+  "date": "2026-12-19T00:42:20",
+  "link": "https://www.blocktempo.com/openai-gpt-live-1-2-full-duplex-live-video-chatgpt-voice/",
+  "title": "OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線",
+  "excerpt": "OpenAI 推出新一代語音模型 GPT-Live-1.2，把原本能同時聽和說的全雙工架構延伸到即時影片，讓",
+  "category": "Openai",
+  "tags": [
+   "Openai"
+  ]
+ },
+ {
+  "id": 574732,
+  "date": "2026-12-19T00:36:17",
+  "link": "https://www.blocktempo.com/coinbase-au10tix-identity-verification-security-incident/",
+  "title": "Coinbase 第三方身分驗證商 AU10TIX 出事！部分客戶資料受影響，已改由其他服務驗證",
+  "excerpt": "Coinbase 通知一小群客戶，第三方身分驗證商 AU10TIX 發生安全事件，部分 Coinbase 客戶",
+  "category": "交易所",
+  "tags": [
+   "交易所"
+  ]
+ },
+ {
+  "id": 574725,
+  "date": "2026-12-19T00:21:40",
+  "link": "https://www.blocktempo.com/deloitte-us-payroll-data-breach-389450-people/",
+  "title": "德勤美國業務遭駭！員工薪資個資外洩影響近 38.9 萬人，社會安全碼與銀行帳號都在內",
+  "excerpt": "四大會計師事務所德勤美國業務遭駭，389,450 人的薪資個資外洩，包括社會安全碼、出生日期、銀行帳戶與銀行路",
+  "category": "安全",
+  "tags": [
+   "安全",
+   "美國"
+  ]
+ },
+ {
+  "id": 574717,
+  "date": "2026-12-19T00:17:44",
+  "link": "https://www.blocktempo.com/culper-short-nvidia-lending-amazon-buy-gpus-vendor-financing/",
+  "title": "做空機構 Culper 再轟輝達：Nvidia 正借錢給客戶買 GPU，我們仍選擇放空",
+  "excerpt": "做空機構 Culper 重申仍放空輝達，指控輝達自己出錢借給客戶購買自家 GPU，並點名亞馬遜最高 800 億",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 574699,
+  "date": "2026-12-18T22:42:16",
+  "link": "https://www.blocktempo.com/standard-chartered-bullish-arbitrum-2030-price-target-revenue/",
+  "title": "渣打守住 Arbitrum 看多立場！2030 年目標價 10 美元沒變",
+  "excerpt": "渣打銀行數位資產研究全球主管 Geoffrey Kendrick 在 Arbitrum 基金會首份機構採納報告",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 574692,
+  "date": "2026-12-18T22:36:55",
+  "link": "https://www.blocktempo.com/meta-monthly-ai-token-budgets-full-time-employees-january/",
+  "title": "Meta 明年 1 月起替員工設每月 AI token 預算！逾 1.2 萬人已先試用，額度用完可動用部門預算",
+  "excerpt": "Meta 計劃從 2027 年 1 月起，依職務類別為全職員工設定每月 AI token 預算，個人額度用完可",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 574688,
+  "date": "2026-12-18T21:41:52",
+  "link": "https://www.blocktempo.com/russia-duma-passes-usdt-usdc-vat-exemption-retroactive-september/",
+  "title": "俄羅斯國家杜馬通過稅法修正！USDT、USDC 免 22% 增值稅並追溯 9 月 1 日後交易",
+  "excerpt": "俄羅斯國家杜馬 12 月 17 日二讀、三讀通過稅法修正，讓 USDT、USDC 等穩定幣交易免繳 22% 增",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 574683,
+  "date": "2026-12-18T21:28:40",
+  "link": "https://www.blocktempo.com/minimax-atum-li-bitcoin-cryptography-attack-cost-market-pessimism/",
+  "title": "破解一次若要 100 億美元就不划算！MiniMax 安全負責人：市場可能把 AI 對比特幣的威脅想得太悲觀",
+  "excerpt": "MiniMax 安全負責人 Atum Li 表示，評估 AI 對比特幣的密碼學威脅要看破解成本，外界不清楚這些",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "獨立觀點"
+  ]
+ },
+ {
+  "id": 574671,
+  "date": "2026-12-18T21:24:52",
+  "link": "https://www.blocktempo.com/anthropic-claude-conjectures-biology-catalog-100-million-grants/",
+  "title": "Anthropic 公開 Claude 生物學猜想目錄：出資 1 億美元請全球實驗室驗證",
+  "excerpt": "Anthropic 公開「Claude Conjectures」目錄，收錄數百項由 Claude 代理從公開基",
+  "category": "Anthropic",
+  "tags": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": 574666,
+  "date": "2026-12-18T20:52:02",
+  "link": "https://www.blocktempo.com/bitcoin-2026-failed-digital-gold-macro-risk-asset-oak-research/",
+  "title": "比特幣 2026 年下跌 51% 沒當上數位黃金！三大研究機構：2027 需要新的投資敘事",
+  "excerpt": "OAK Research、Castle Labs 與 Four Pillars 聯合發布的年度報告《Crypt",
+  "category": "比特幣",
+  "tags": [
+   "比特幣"
+  ]
+ },
+ {
+  "id": 574649,
+  "date": "2026-12-18T20:44:29",
+  "link": "https://www.blocktempo.com/sergey-brin-google-ai-compute-allocation-ft-talent-exodus/",
+  "title": "Google 共同創辦人 Brin 靠 25% 投票權主導 AI 算力分配！核心人才接連出走、雲端營收卻大增 84%",
+  "excerpt": "金融時報指出，Google 共同創辦人 Sergey Brin 雖無正式頭銜，卻憑約 25% 投票權實際主導",
+  "category": "Google",
+  "tags": [
+   "Google"
+  ]
+ },
+ {
+  "id": 574643,
+  "date": "2026-12-18T20:34:51",
+  "link": "https://www.blocktempo.com/bitgo-bitcoin-put-skew-record-cryptography-threat-before-december-crash/",
+  "title": "BitGo：比特幣看跌偏度超越 FTX 時期，期權早在 12 月崩跌前就反映密碼學威脅",
+  "excerpt": "BitGo 研究主管 Greg Cipolaro 指出，比特幣 90 天期 25 Delta 看跌偏度已升至樣",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 574638,
+  "date": "2026-12-18T20:27:17",
+  "link": "https://www.blocktempo.com/american-bitcoin-70-percent-miners-offline-by-year-end-reuters/",
+  "title": "川普家族兩家比特幣上市公司重挫！投資人估虧 29 億美元，American Bitcoin 年底約 70% 礦機將停機",
+  "excerpt": "路透分析公司申報文件後指出，川普之子 Eric Trump 共同創辦的比特幣礦企 American Bitco",
+  "category": "挖礦",
+  "tags": [
+   "挖礦"
+  ]
+ },
+ {
+  "id": 574633,
+  "date": "2026-12-18T20:17:27",
+  "link": "https://www.blocktempo.com/starkware-eli-ben-sasson-quantum-migration-security-beyond-deadlines/",
+  "title": "抗量子別只比誰快！StarkWare 執行長點出三個關鍵問題，方案與整體安全更重要",
+  "excerpt": "StarkWare 執行長 Eli Ben-Sasson 指出，本週多家區塊鏈陸續公布量子安全期限，不少鎖定",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場"
+  ]
+ },
+ {
+  "id": 574627,
+  "date": "2026-12-18T20:14:22",
+  "link": "https://www.blocktempo.com/sp500-tech-sector-erases-31-9-percent-ytd-gain-bespoke/",
+  "title": "標普 500 科技板塊吐光年內 31.9% 漲幅！創 1990 年來板塊最大漲幅回吐",
+  "excerpt": "美國研究機構 Bespoke Investment Group 在報告中指出，標普 500 科技板塊截至 10",
+  "category": "金融市場",
+  "tags": [
+   "即時新聞",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 574614,
+  "date": "2026-12-18T20:06:08",
+  "link": "https://www.blocktempo.com/four-dormant-bitcoin-wallets-move-2037-btc-overnight/",
+  "title": "老錢包深夜集體甦醒！4 個地址 8 小時轉走 2,037 枚比特幣",
+  "excerpt": "四個沉睡超過十年的比特幣地址，在 12 月 18 日凌晨的八個多小時內接連轉出 2,037.79 枚比特幣，約",
+  "category": "比特幣",
+  "tags": [
+   "即時新聞",
+   "比特幣"
+  ]
+ },
+ {
   "id": 574542,
   "date": "2026-12-18T16:47:03",
   "link": "https://www.blocktempo.com/korean-youtuber-choi-seungjeong-crypto-fraud-referred-prosecution-87th-floor/",
@@ -6871,208 +7063,6 @@
   "category": "台灣",
   "tags": [
    "台灣"
-  ]
- },
- {
-  "id": 568887,
-  "date": "2026-12-05T15:25:00",
-  "link": "https://www.blocktempo.com/supreme-court-alaska-pilot-jouppi-plane-forfeiture-six-pack-beer/",
-  "title": "大法官笑稱「史上最危險的六罐啤酒」，83 歲機師恐失飛機",
-  "excerpt": "美國最高法院本週二（12/1）審理一架小飛機該不該被沒收。阿拉斯加州要拿走 83 歲退休機師 Ken Joup",
-  "category": "美國",
-  "tags": [
-   "即時新聞",
-   "美國"
-  ]
- },
- {
-  "id": 568883,
-  "date": "2026-12-05T15:05:34",
-  "link": "https://www.blocktempo.com/spotify-audio-twin-pyongyang-north-korea-capricorn-kim-jong-un/",
-  "title": "Spotify 雙胞胎在平壤、42 歲摩羯座？網友想到金正恩",
-  "excerpt": "Spotify 年度回顧新功能「音樂雙胞胎」（Audio Twin），替一名美國音樂人配到一位住在平壤附近、4",
-  "category": "亞太",
-  "tags": [
-   "亞太",
-   "即時新聞"
-  ]
- },
- {
-  "id": 568871,
-  "date": "2026-12-05T14:19:05",
-  "link": "https://www.blocktempo.com/costco-taiwan-japan-membership-fee-gap-hot-dog-yen-exchange/",
-  "title": "台灣好市多年費比日本貴近 4 成，日本熱狗只要 37 元",
-  "excerpt": "國內好市多金星會員年費 1,500 元，日本好市多一般會員 5,280 日圓。以 12/5 上午國際匯率約 1",
-  "category": "亞太",
-  "tags": [
-   "亞太",
-   "台灣"
-  ]
- },
- {
-  "id": 568867,
-  "date": "2026-12-05T13:52:52",
-  "link": "https://www.blocktempo.com/california-man-wires-1994-jeep-cherokee-claude-chatgpt-ai-agents/",
-  "title": "ChatGPT 一句話，1994 年 Jeep 發動開窗",
-  "excerpt": "加州 YouTube 創作者 Muhammad Zulali 把自己的 1994 年 Jeep Cheroke",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "即時新聞"
-  ]
- },
- {
-  "id": 568863,
-  "date": "2026-12-05T13:27:20",
-  "link": "https://www.blocktempo.com/apechain-hack-onchain-job-application-money-laundering-offer-yuga-bounty/",
-  "title": "無聊猿 ApeChain 駭客收到一封鏈上洗錢求職信",
-  "excerpt": "無聊猿（BAYC）母公司 Yuga Labs 主導的區塊鏈 ApeChain 本週被駭近 1,000 萬美元，",
-  "category": "nft",
-  "tags": [
-   "nft",
-   "即時新聞"
-  ]
- },
- {
-  "id": 568858,
-  "date": "2026-12-05T13:00:25",
-  "link": "https://www.blocktempo.com/korean-convenience-store-coffee-candy-china-made-taiwanese-tourists-cu/",
-  "title": "韓國超商咖啡糖背面寫中國製，CU 外國客買氣過半來自台灣",
-  "excerpt": "韓國超商 CU 今年 11 月 1 日到 25 日的咖啡糖營收，比 1 月同期多 210.4%，其中 34%",
-  "category": "亞太",
-  "tags": [
-   "亞太",
-   "台灣"
-  ]
- },
- {
-  "id": 568854,
-  "date": "2026-12-05T12:30:05",
-  "link": "https://www.blocktempo.com/yunlin-daughter-rents-retired-father-threads-prison-meals-cockroach-wedding/",
-  "title": "70 歲老爸出租中：陪診、監獄會客送餐、打蟑螂都接",
-  "excerpt": "雲林虎尾一名女兒 12/2 在 Threads 發文，想把退休在家的 70 歲老爸「出租」出去。接案範圍從陪長",
-  "category": "台灣",
-  "tags": [
-   "台灣"
-  ]
- },
- {
-  "id": 568831,
-  "date": "2026-12-05T11:44:51",
-  "link": "https://www.blocktempo.com/bitcoin-quantum-crisis-timeline-explained-shor-algorithm-public-key-migration/",
-  "title": "全解析》比特幣危機：量子破解的時間序",
-  "excerpt": "比特幣這週跌破 5 萬美元，市場吵的都是同一件事：量子電腦與 AI，會不會撬開保護比特幣的那道數學鎖。答案取決",
-  "category": "安全",
-  "tags": [
-   "安全",
-   "比特幣"
-  ]
- },
- {
-  "id": 568842,
-  "date": "2026-12-05T11:43:18",
-  "link": "https://www.blocktempo.com/bitget-wallet-quantum-resistant-multi-algorithm-signature-verification-evm-chains/",
-  "title": "Bitget Wallet 披露抗量子安全進展，多算法驗簽架構已部署至 14 條 EVM 鏈",
-  "excerpt": "Bitget Wallet公布抗量子安全布局進展，已完成基於EIP-7702的多演算法驗簽架構升級，並部署至1",
-  "category": "安全",
-  "tags": [
-   "安全",
-   "錢包"
-  ]
- },
- {
-  "id": 568846,
-  "date": "2026-12-05T11:39:53",
-  "link": "https://www.blocktempo.com/winklevoss-bitcoin-drop-upgrade-doubt-musk-agrees-p256-secp256k1-curve/",
-  "title": "比特幣月跌 4 成，Winklevoss 歸咎市場不信能升級",
-  "excerpt": "Gemini 共同創辦人 Tyler Winklevoss 今天（12/5）清晨 6 時在 X 發文，把比特幣",
-  "category": "比特幣",
-  "tags": [
-   "即時新聞",
-   "比特幣"
-  ]
- },
- {
-  "id": 568790,
-  "date": "2026-12-05T11:23:17",
-  "link": "https://www.blocktempo.com/strategy-mstr-shares-lowest-since-2024-bitcoin-unrealized-losses/",
-  "title": "MSTR 跌破 70 美元！比特幣未實現虧損逼近 230 億",
-  "excerpt": "比特幣跌破 49,000 美元之際，全球最大企業比特幣財庫 Strategy 股價單週重挫近 20%，週五收在",
-  "category": "市場分析",
-  "tags": [
-   "市場分析",
-   "比特幣"
-  ]
- },
- {
-  "id": 568828,
-  "date": "2026-12-05T10:50:44",
-  "link": "https://www.blocktempo.com/ethereum-post-quantum-devnet-three-networks-leanxmss-validators-ethpandaops-binji/",
-  "title": "6.5 萬驗證者上陣，以太坊 12/8 三條抗量子開發網齊開",
-  "excerpt": "以太坊抗量子開發網預計下週二（12/8）一次上線 3 條，驗證者規模擴大到 65,536 名。Ethlabs",
-  "category": "以太坊",
-  "tags": [
-   "以太坊",
-   "即時新聞"
-  ]
- },
- {
-  "id": 568824,
-  "date": "2026-12-05T10:32:27",
-  "link": "https://www.blocktempo.com/tether-usdt-overtakes-ethereum-market-cap-second-place-coingecko-bitmine/",
-  "title": "以太坊市值被 USDT 超車，一年前還是對方近兩倍",
-  "excerpt": "USDT 市值今天（12/5）上午超過以太坊，升上加密貨幣第二大。CoinGecko 上午 10 時 27 分",
-  "category": "以太坊",
-  "tags": [
-   "以太坊",
-   "即時新聞"
-  ]
- },
- {
-  "id": 568814,
-  "date": "2026-12-05T10:08:48",
-  "link": "https://www.blocktempo.com/standard-chartered-halves-bitcoin-price-targets-ai-quantum-old-wallets/",
-  "title": "渣打：AI 與量子威脅舊錢包，比特幣年底目標砍到 6 萬",
-  "excerpt": "渣打銀行把比特幣 2026 年底目標價從 10 萬美元降到 6 萬美元，2027 到 2030 年的目標全部砍",
-  "category": "比特幣",
-  "tags": [
-   "即時新聞",
-   "比特幣"
-  ]
- },
- {
-  "id": 568808,
-  "date": "2026-12-05T09:40:08",
-  "link": "https://www.blocktempo.com/bitcoin-ethereum-market-crash-ai-selloff-fear-index-december/",
-  "title": "比特幣 24 小時跌近 16%，最低探至 4.2 萬",
-  "excerpt": "比特幣（BTC）24 小時跌 16.3%，Binance 現報 44,098 美元、最低見 42,000 美元",
-  "category": "市場分析",
-  "tags": [
-   "即時新聞",
-   "市場分析"
-  ]
- },
- {
-  "id": 568768,
-  "date": "2026-12-05T03:21:08",
-  "link": "https://www.blocktempo.com/bitcoin-breaks-below-49000-binance-low-48900-coinglass-liquidations/",
-  "title": "比特幣跌破 4.9 萬美元創 2024 年 8 月以來新低！24 小時全網爆倉 10.35 億美元",
-  "excerpt": "比特幣在台北時間 12 月 5 日凌晨繼續下殺，幣安現貨最低見到 4 萬 8,900 美元並跌破 4.9 萬關",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 568761,
-  "date": "2026-12-05T02:56:58",
-  "link": "https://www.blocktempo.com/musk-tesla-agm-bitcoin-long-term-future-excellent-design/",
-  "title": "馬斯克：比特幣的長期前景良好，它的設計非常出色",
-  "excerpt": "特斯拉執行長馬斯克（Elon Musk）在 2026 年度股東大會被問到會不會買在低點。他說比特幣長期前景良好",
-  "category": "比特幣",
-  "tags": [
-   "比特幣",
-   "獨立觀點"
   ]
  }
 ]
