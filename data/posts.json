@@ -1,5 +1,266 @@
 [
  {
+  "id": 575342,
+  "date": "2026-12-20T17:49:54",
+  "link": "https://www.blocktempo.com/elon-musk-explains-grok-bot-usage-limits-break-even-training/",
+  "title": "馬斯克談 Grok Bot 降額度爭議：要嘛不虧錢，要嘛用戶授權對話資料訓練",
+  "excerpt": "馬斯克稍早於 X 發文，正面回應 Grok Bot 使用額度受限的爭議。他直言團隊運作的底線只有兩條：訂閱營收",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "美國"
+  ]
+ },
+ {
+  "id": 575327,
+  "date": "2026-12-20T17:16:52",
+  "link": "https://www.blocktempo.com/robinhood-agentic-trading-chatgpt-grok-bot-muse-stocks-options-crypto/",
+  "title": "Robinhood 現在可以讓 Muse、ChatGPT 和 Grok 代你下單",
+  "excerpt": "以後在聊天視窗裡叫 AI 幫忙買股票，可能不再只是查資料。Robinhood 宣布讓 Muse、ChatGPT",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "交易所",
+   "美國"
+  ]
+ },
+ {
+  "id": 575316,
+  "date": "2026-12-20T17:11:49",
+  "link": "https://www.blocktempo.com/solar-satellite-space-bitcoin-mining-patent-application-one-block-years/",
+  "title": "發明者為太空挖比特幣申請專利，自估 2 到 3 年出一塊",
+  "excerpt": "把礦機送上太空，用太陽能挖比特幣，聽起來像科幻情節，但已經有人為此申請專利。美國專利申請案 US2026037",
+  "category": "挖礦",
+  "tags": [
+   "挖礦",
+   "比特幣"
+  ]
+ },
+ {
+  "id": 575307,
+  "date": "2026-12-20T17:11:25",
+  "link": "https://www.blocktempo.com/meta-muse-interests-connector-shares-chat-summaries-facebook-instagram-ads/",
+  "title": "Meta Muse 聊天興趣摘要將分享給 FB、IG 做廣告，如何關閉教學",
+  "excerpt": "和 AI 助理聊天時隨口提到的喜好，日後可能左右你在社群平台上看到的廣告。Meta 宣布為個人 AI 代理 M",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "美國"
+  ]
+ },
+ {
+  "id": 575279,
+  "date": "2026-12-20T17:00:19",
+  "link": "https://www.blocktempo.com/bloomberg-top-twenty-us-crypto-stocks-median-drop-this-year/",
+  "title": "比特幣歹年冬，美國前 20 大加密股中位數跌近 45%",
+  "excerpt": "彭博於 12 月 19 日回顧 2026 年美股加密板塊表現指出，美國前 20 大上市加密公司今年股價中位數跌",
+  "category": "美國",
+  "tags": [
+   "美國",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 575286,
+  "date": "2026-12-20T16:47:20",
+  "link": "https://www.blocktempo.com/bitcoin-mayer-multiple-stays-below-two-hundred-day-moving-average/",
+  "title": "聖誕行情有戲？比特幣連 17 天落低估區，梅爾倍數 0.68",
+  "excerpt": "CryptoQuant 認證分析師 Axel Adler Jr. 公布最新數據顯示，截至 12 月 19 日收",
+  "category": "市場分析",
+  "tags": [
+   "市場分析",
+   "比特幣"
+  ]
+ },
+ {
+  "id": 575296,
+  "date": "2026-12-20T16:24:09",
+  "link": "https://www.blocktempo.com/general-reasoning-relic-y2k-20b-open-model-1999-knowledge-cutoff/",
+  "title": "這個開源模型 Relic-Y2K 只用 2000 年前資料訓練：能猜中後來歷史嗎？",
+  "excerpt": "如果 AI 從沒看過 21 世紀，它猜得到後來發生的事嗎？General Reasoning 推出的開源模型",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 575264,
+  "date": "2026-12-20T16:07:07",
+  "link": "https://www.blocktempo.com/circle-usyc-becomes-largest-tokenized-us-treasury-product-market-cap/",
+  "title": "Circle 的短期收益基金 USYC 市值達 25 億美元，登最大代幣化美債產品",
+  "excerpt": "Token Terminal 公布最新統計，Circle 旗下代幣化短期收益基金 USYC 市值已達 25 億",
+  "category": "RWA",
+  "tags": [
+   "RWA",
+   "穩定幣",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 575271,
+  "date": "2026-12-20T15:05:38",
+  "link": "https://www.blocktempo.com/tracebit-agents-play-games-ai-attack-agents-distracted-nethack-tetris/",
+  "title": "笑死》拿遊戲當誘餌，竟讓 AI 攻擊耗時拉長 2.7 倍",
+  "excerpt": "把電動遊戲丟到駭客路上，AI 會不會停下來玩？資安公司 Tracebit 12 月公布的研究〈Agents P",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 575235,
+  "date": "2026-12-20T13:52:48",
+  "link": "https://www.blocktempo.com/anthropic-president-daniela-amodei-becomes-richest-self-made-woman-america/",
+  "title": "Anthropic 總裁成美國白手起家女首富，身家逾 330 億美元",
+  "excerpt": "AI 巨頭 Anthropic 上市一個月來股價大漲近 87%、市值衝破 2 兆美元。現年 39 歲的共同創辦",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "Anthropic"
+  ]
+ },
+ {
+  "id": 575252,
+  "date": "2026-12-20T13:34:08",
+  "link": "https://www.blocktempo.com/cathay-united-bank-confirms-external-abnormal-attempts-afa-verification-sms/",
+  "title": "國泰世華回應簡訊異常：偵測到外部異常登入、部分帳號被鎖，受影響人數與個資外洩情況尚未明朗",
+  "excerpt": "國泰世華銀行稍早在官網發布公告，證實網路銀行及智能助理阿發服務出現外部異常嘗試行為，導致部分客戶的網銀用戶代號",
+  "category": "台灣",
+  "tags": [
+   "即時新聞",
+   "台灣",
+   "安全",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 575110,
+  "date": "2026-12-20T13:07:52",
+  "link": "https://www.blocktempo.com/base-and-arbitrum-quantum-proof-wallet-roadmap-push-for-2027/",
+  "title": "Base 與 Arbitrum 同步公布抗量子路線圖，2027 年先換簽章不換地址",
+  "excerpt": "Base 與 Arbitrum 同日端出抗量子升級規劃，時間點都落在 2027 年。前者集結 33 家企業與專",
+  "category": "以太坊",
+  "tags": [
+   "以太坊",
+   "安全"
+  ]
+ },
+ {
+  "id": 575221,
+  "date": "2026-12-20T13:03:35",
+  "link": "https://www.blocktempo.com/meta-releases-muse-glimmer-15-open-weight-local-agentic-model/",
+  "title": "Meta 開源 30B 本機地模型 Muse Glimmer 1.5，單顯卡跑分勝 Qwen4-35B",
+  "excerpt": "Meta 正式釋出 300 億參數的開源本機多模態模型 Muse Glimmer 1.5，採 Apache 2",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 575206,
+  "date": "2026-12-20T11:50:30",
+  "link": "https://www.blocktempo.com/openai-releases-model-generated-proof-of-bsd-rank-conjecture-lean/",
+  "title": "OpenAI 再攻千禧年難題，發 896 頁論文稱已證明 BSD 秩猜想",
+  "excerpt": "OpenAI 於官方 GitHub 專案庫釋出 896 頁預印本論文與 Lean 形式化檔案，宣稱由內部未命名",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "Openai",
+   "即時新聞",
+   "技術"
+  ]
+ },
+ {
+  "id": 575114,
+  "date": "2026-12-20T11:36:23",
+  "link": "https://www.blocktempo.com/anthropic-rattle-rust-inspired-language-formally-verifies-code-machine-level/",
+  "title": "為 AI Coding 而生》Anthropic 公開新程式語言 Rattle，GitHub 三天破 2 萬星",
+  "excerpt": "Anthropic 發布受 Rust 啟發的程式語言 Rattle 預覽版，透過 AnTT 系統讓開發者與 A",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "安全"
+  ]
+ },
+ {
+  "id": 575192,
+  "date": "2026-12-20T11:18:03",
+  "link": "https://www.blocktempo.com/cathay-united-bank-users-report-verification-sms-customer-service-unreachable/",
+  "title": "國泰世華回應網銀異常：偵測外部異常嘗試，暫關部分驗證功能",
+  "excerpt": "Threads 上今（20）早有多名使用者回報說，明明自己沒有操作付款，卻收到國泰世華智能助理發出的身分驗證動",
+  "category": "台灣",
+  "tags": [
+   "台灣",
+   "安全",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 574879,
+  "date": "2026-12-20T10:59:23",
+  "link": "https://www.blocktempo.com/university-toronto-tells-staff-prepare-work-offline-two-months-cyberattacks/",
+  "title": "超前部署》多倫多大學要教職員備妥紙本，做好沒網路也能授課的準備",
+  "excerpt": "彭博新聞報導，多倫多大學主管教學課程的副教務長與主管研究的副校長在 12 月 17 日向教師發出內部郵件，請教",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "其他國家",
+   "安全"
+  ]
+ },
+ {
+  "id": 575175,
+  "date": "2026-12-20T10:43:53",
+  "link": "https://www.blocktempo.com/big-short-steve-eisman-slams-ai-labs-manufactured-crisis-moat/",
+  "title": "《大賣空》本尊批 AI 巨頭捏造末日危機：想靠監管築護城河",
+  "excerpt": "《大賣空》原型人物 Steve Eisman 接受 CNBC《Squawk Box》專訪的片段近兩日在 X 再",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "Anthropic",
+   "Openai",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 575129,
+  "date": "2026-12-20T10:19:10",
+  "link": "https://www.blocktempo.com/us-housing-recession-existing-home-sales-plunge-five-alarm-warning/",
+  "title": "美國房市冰封後裂痕盡現，成屋銷售創 2010 年以來新低",
+  "excerpt": "美國房市在長期高利率冰封後出現裂痕，11 月成屋銷售年率降至 349 萬戶，創 2010 年 7 月以來新低，",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 575157,
+  "date": "2026-12-20T10:16:43",
+  "link": "https://www.blocktempo.com/bitcoin-rebound-47000-ethereum-fear-greed-13-morning-roundup/",
+  "title": "比特幣反彈站回 4.7 萬美元，以太坊同步走高，恐懼指數回升至 13",
+  "excerpt": "比特幣今（20）日反彈逾 1.3%、站回 4.7 萬美元，以太坊同步走高至 1,564 美元；恐懼與貪婪指數回",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 575099,
+  "date": "2026-12-20T10:12:02",
+  "link": "https://www.blocktempo.com/crypto-mogul-destiny-plan-private-caribbean-enclave-nevis-zone-outrage/",
+  "title": "加密富豪想在加勒比海小島建私人特區，免稅、自有維安與刑法",
+  "excerpt": "比利時出生的加密貨幣億萬富翁 Olivier Janssens 計畫在加勒比海尼維斯島南岸打造容納 3 萬人的",
+  "category": "法規",
+  "tags": [
+   "即時新聞",
+   "法規"
+  ]
+ },
+ {
   "id": 575088,
   "date": "2026-12-19T23:16:42",
   "link": "https://www.blocktempo.com/elad-gil-ai-tenfold-acceleration-2027-full-translation-observations-predictions/",
@@ -6823,272 +7084,6 @@
   "tags": [
    "即時新聞",
    "比特幣"
-  ]
- },
- {
-  "id": 569261,
-  "date": "2026-12-06T18:33:10",
-  "link": "https://www.blocktempo.com/japan-fsa-suspends-yamabuki-audit-firm-over-aqualine-crypto-overstatement/",
-  "title": "漏查加密資產高估，日本會計師事務所停接新案半年",
-  "excerpt": "日本金融廳 12/4 懲戒京都會計師事務所 Yamabuki（監査法人やまぶき），自 12/7 起停接新審計客",
-  "category": "其他國家",
-  "tags": [
-   "其他國家",
-   "即時新聞",
-   "法規"
-  ]
- },
- {
-  "id": 569255,
-  "date": "2026-12-06T18:17:42",
-  "link": "https://www.blocktempo.com/robert-kiyosaki-would-buy-crypto-again-calls-sale-precaution-backlash/",
-  "title": "富爸爸清倉後改口「還會再買比特幣」，態度反覆遭網酸",
-  "excerpt": "《富爸爸，窮爸爸》作者清崎上午表示已出清加密貨幣，下午又補發文說賣出是預防、還會再買。 （前情提要：富爸爸宣布",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 569251,
-  "date": "2026-12-06T17:16:18",
-  "link": "https://www.blocktempo.com/zodl-rejects-zcash-coinholder-post-quantum-poll-results-not-binding/",
-  "title": "ZODL 拒背書 Zcash 抗量子投票：結果不算授權",
-  "excerpt": "Zcash 開發團隊 ZODL 今天（12/6）下午發文，表明不背書這場加急的抗量子持幣人投票，並說投票結果不",
-  "category": "其他幣別",
-  "tags": [
-   "其他幣別",
-   "即時新聞"
-  ]
- },
- {
-  "id": 569245,
-  "date": "2026-12-06T16:58:27",
-  "link": "https://www.blocktempo.com/asus-compal-deny-nvidia-ai-server-shipment-halt-taiwan-review/",
-  "title": "華碩、仁寶「否認」伺服器停止出貨傳言，但輝達確實在重新評估台灣出貨",
-  "excerpt": "華碩、仁寶週日發重訊，表示伺服器營運與出貨正常。不過輝達給美國證管會的申報通知則寫明，正在重新評估台灣部分受管",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "台灣",
-   "管制"
-  ]
- },
- {
-  "id": 569236,
-  "date": "2026-12-06T16:05:43",
-  "link": "https://www.blocktempo.com/chip-dollar-replaces-petrodollar-compute-capital-two-paths-stablecoin-treasuries/",
-  "title": "《温宏駿穩定幣新金融-27》從石油美元到「晶片美元」：算力資本的兩條路，與一枚不會蒸發的美元",
-  "excerpt": "德意志銀行策略師 Mallika Sachdeva 11 月 16 日發布報告，主張「石油美元」正快速被「晶片",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "穩定幣",
-   "金融市場"
-  ]
- },
- {
-  "id": 569235,
-  "date": "2026-12-06T16:04:34",
-  "link": "https://www.blocktempo.com/korea-fsc-urges-small-exchanges-hold-all-assets-cold-wallets/",
-  "title": "韓國促小交易所冷錢包拉到 100%，法規下限 80%",
-  "excerpt": "韓國金融委員會上個月訂的交易所資安緊急應變指引，請入出金很少的業者積極考慮，把使用者託管的加密資產 100%",
-  "category": "交易所",
-  "tags": [
-   "交易所",
-   "即時新聞",
-   "管制"
-  ]
- },
- {
-  "id": 569231,
-  "date": "2026-12-06T15:42:02",
-  "link": "https://www.blocktempo.com/openai-dot-agent-unprompted-constant-weight-code-record-altman-brouwer/",
-  "title": "OpenAI Dot 主動破數學紀錄，奧特曼再貼出 642",
-  "excerpt": "萊斯大學博士生 Will Echols 只請他的 OpenAI Dot 留意幾個數學問題的新進展，Dot 卻自",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "Openai",
-   "即時新聞"
-  ]
- },
- {
-  "id": 569226,
-  "date": "2026-12-06T15:23:13",
-  "link": "https://www.blocktempo.com/tether-bitcoin-reserve-unchanged-galaxy-alex-thorn-rebuts-selling-claim/",
-  "title": "Tether 被指暴跌中賣比特幣，鏈上 9.7 萬枚沒動",
-  "excerpt": "Build Markets 投資長 Matt Dines 推測，穩定幣發行商 Tether 在比特幣暴跌時賣幣",
-  "category": "比特幣",
-  "tags": [
-   "即時新聞",
-   "比特幣",
-   "穩定幣"
-  ]
- },
- {
-  "id": 569222,
-  "date": "2026-12-06T14:49:17",
-  "link": "https://www.blocktempo.com/blackrock-report-seven-chains-post-quantum-hyperliquid-avalanche-no-roadmap/",
-  "title": "貝萊德幫七條鏈做抗量子體檢，兩條沒有路線圖",
-  "excerpt": "全球最大資產管理公司貝萊德（BlackRock）12/2 發布一份智慧合約區塊鏈研究報告，逐一列出以太坊、So",
-  "category": "安全",
-  "tags": [
-   "即時新聞",
-   "安全",
-   "私人機構報告"
-  ]
- },
- {
-  "id": 569208,
-  "date": "2026-12-06T14:30:41",
-  "link": "https://www.blocktempo.com/standard-chartered-suspends-digital-banking-asia-africa-taiwan-cybersecurity-controls/",
-  "title": "渣打以加強資安為由主動關閉多國網路銀行！台灣也暫停",
-  "excerpt": "渣打 12 月 5 日起在亞非多個市場暫停網銀與手機銀行，新加坡金管局說是集團決定加強網路安全控管，台灣也暫停",
-  "category": "安全",
-  "tags": [
-   "即時新聞",
-   "安全",
-   "銀行"
-  ]
- },
- {
-  "id": 569200,
-  "date": "2026-12-06T14:27:21",
-  "link": "https://www.blocktempo.com/jensen-huang-transcript-trump-asked-fifty-percent-h200-china-fee/",
-  "title": "川普原本想抽輝達一半！黃仁勳國會逐字稿揭 H200 抽成內幕",
-  "excerpt": "眾議院公開黃仁勳 12 月 1 日閉門問話的 253 頁逐字稿：揭露 H200 賣中國要交的 25% 費用，是",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "法規",
-   "美國"
-  ]
- },
- {
-  "id": 569203,
-  "date": "2026-12-06T14:20:08",
-  "link": "https://www.blocktempo.com/alibaba-qwen4-35b-a3b-open-weights-apache-license-runs-laptops/",
-  "title": "阿里開放 Qwen4-35B 小模型下載：24GB 筆電就能跑",
-  "excerpt": "阿里巴巴 12 月 4 日開放 Qwen4 系列第一款模型 Qwen4-35B-A3B 下載，採可商用的 Ap",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "中國"
-  ]
- },
- {
-  "id": 569196,
-  "date": "2026-12-06T14:06:36",
-  "link": "https://www.blocktempo.com/espresso-pqsb-quantum-safe-bitcoin-laptop-seconds-without-soft-fork/",
-  "title": "抗量子比特幣交易免分叉：Espresso 筆電 17 秒簽好",
-  "excerpt": "區塊鏈研究團隊 Espresso Systems 公布比特幣抗量子交易做法 PQSB，持有人不必等軟分叉，自己",
-  "category": "安全",
-  "tags": [
-   "即時新聞",
-   "安全",
-   "比特幣"
-  ]
- },
- {
-  "id": 569189,
-  "date": "2026-12-06T13:37:45",
-  "link": "https://www.blocktempo.com/uxlink-hacker-linked-wallets-lose-millions-on-hyperliquid-eth-longs/",
-  "title": "UXLINK 駭客疑重押 ETH，三天虧逾 1,700 萬鎂",
-  "excerpt": "四個資金同源、其中一個被標記為 UXLINK 駭客的錢包，本週在 Hyperliquid 押上約 8.6 萬枚",
-  "category": "以太坊",
-  "tags": [
-   "以太坊",
-   "即時新聞",
-   "安全"
-  ]
- },
- {
-  "id": 569184,
-  "date": "2026-12-06T13:24:25",
-  "link": "https://www.blocktempo.com/youtube-cuts-fully-ai-songs-from-subscription-payouts-ads-remain/",
-  "title": "YouTube 訂閱費不再分給純 AI 歌，只剩廣告收入能賺",
-  "excerpt": "YouTube 美國時間 12/4 宣布，完全由 AI 生成的歌曲正陸續被排除在音樂訂閱分潤之外，廣告收入照拿",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "即時新聞",
-   "社交"
-  ]
- },
- {
-  "id": 569173,
-  "date": "2026-12-06T12:46:32",
-  "link": "https://www.blocktempo.com/second-hand-telstra-router-tailscale-backdoor-named-after-buyer-surname/",
-  "title": "二手路由器開箱驚魂：賣家偷裝後門，直通自家網路（自救檢查方法）",
-  "excerpt": "捷克一名網友在二手平台 Bazoš 花 160 歐元（約新台幣 5,700 元）買下一台二手 5G 路由器，到",
-  "category": "安全",
-  "tags": [
-   "即時新聞",
-   "安全"
-  ]
- },
- {
-  "id": 569153,
-  "date": "2026-12-06T12:40:38",
-  "link": "https://www.blocktempo.com/ton-post-quantum-keys-wallets-validators-two-weeks-hard-fork/",
-  "title": "Gram(TON)兩週後開放抗量子金鑰登記：不是立刻換，被破解才硬分叉",
-  "excerpt": "TON Core 表示兩週內主流錢包與驗證者工具將開放預先建立抗量子金鑰，並把新舊金鑰的對應關係記在鏈上；萬一",
-  "category": "區塊鏈平台",
-  "tags": [
-   "區塊鏈平台",
-   "安全"
-  ]
- },
- {
-  "id": 569162,
-  "date": "2026-12-06T12:21:56",
-  "link": "https://www.blocktempo.com/trump-keeps-tsmc-golden-shovel-air-force-one-inflates-investment/",
-  "title": "川普帶走台積電動土金鏟子，新美廠將生產最新 1.4 奈米晶片＋先進封裝",
-  "excerpt": "美國總統川普在亞利桑那州當地時間 12/4 下午出席台積電第 5 座晶圓廠動土典禮，用金色鏟子挖完土後說「我想",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "即時新聞",
-   "台灣",
-   "美國"
-  ]
- },
- {
-  "id": 569157,
-  "date": "2026-12-06T12:01:35",
-  "link": "https://www.blocktempo.com/andon-labs-ai-agents-start-fifteen-businesses-all-lose-money/",
-  "title": "讓 AI 開公司實驗：全部賠錢，三家在當聖誕老人",
-  "excerpt": "AI 研究公司 Andon Labs 讓 Claude、GPT、Gemini 三個模型各開 5 家真公司，每家",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "即時新聞"
-  ]
- },
- {
-  "id": 569113,
-  "date": "2026-12-06T11:35:21",
-  "link": "https://www.blocktempo.com/fincen-delays-mexc-9714-transfer-ban-30-days/",
-  "title": "美國財政部暫緩 MEXC 斷金流令 30 天，生效日延至 2027 年 1 月",
-  "excerpt": "美國財政部 FinCEN 把針對 MEXC Global 的斷金流命令延後 30 天，生效日從 12 月 10",
-  "category": "法規",
-  "tags": [
-   "即時新聞",
-   "法規"
-  ]
- },
- {
-  "id": 569125,
-  "date": "2026-12-06T11:31:55",
-  "link": "https://www.blocktempo.com/nvidia-board-subpoena-senate-banking-committee-huang-reinstatement-warren-timing/",
-  "title": "美國會擬傳喚輝達董事會：問清楚誰讓黃仁勳 11 天就回任 CEO？",
-  "excerpt": "參議院銀行委員會兩黨都想對輝達董事會發傳票，但時間點還沒定，可能要等到 2027 年民主黨接掌參院。國會想弄清",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "法規",
-   "美國"
   ]
  }
 ]
