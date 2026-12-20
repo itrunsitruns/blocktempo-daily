@@ -1,5 +1,103 @@
 [
  {
+  "id": 575088,
+  "date": "2026-12-19T23:16:42",
+  "link": "https://www.blocktempo.com/elad-gil-ai-tenfold-acceleration-2027-full-translation-observations-predictions/",
+  "title": "AI 在 2027 年將 10 倍加速進化！矽谷天使 Elad Gil 必看預言",
+  "excerpt": "投資人 Elad Gil 在 X 發表長文《AI 10X acceleration in 2027》，預測 2",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "獨立觀點"
+  ]
+ },
+ {
+  "id": 575071,
+  "date": "2026-12-19T22:57:09",
+  "link": "https://www.blocktempo.com/evaa-postmortem-main-pool-exploit-fake-tston-debt-accounting-bug/",
+  "title": "EVAA 公布遭駭原因：一筆假欠款，讓 90 美元抵押膨脹",
+  "excerpt": "TON 生態借貸協議 EVAA Protocol 今晚（12/19）21 時 53 分公布主池遭駭的事後報告，",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全",
+   "穩定幣"
+  ]
+ },
+ {
+  "id": 575065,
+  "date": "2026-12-19T21:52:31",
+  "link": "https://www.blocktempo.com/binance-flips-cme-bitcoin-open-interest-amid-historic-23b-deleveraging/",
+  "title": "幣安比特幣未平倉量反超 CME：兩平台去槓桿 230 億美元",
+  "excerpt": "經歷超過一年的劇烈去槓桿後，比特幣衍生品市場格局再度洗牌。CryptoQuant 鏈上分析師 Darkfost",
+  "category": "比特幣",
+  "tags": [
+   "即時新聞",
+   "比特幣"
+  ]
+ },
+ {
+  "id": 575054,
+  "date": "2026-12-19T21:19:45",
+  "link": "https://www.blocktempo.com/tether-20b-portfolio-can-back-usdt-after-bitcoin-gold-drop/",
+  "title": "Tether 稱 200 億美元可撐 USDT，回擊儲備疑慮",
+  "excerpt": "比特幣自 9 月底以來重挫約 45%、黃金回跌逾 12%，使全球最大穩定幣 USDT 的儲備緩衝再度面臨市場檢",
+  "category": "穩定幣",
+  "tags": [
+   "即時新聞",
+   "穩定幣"
+  ]
+ },
+ {
+  "id": 575049,
+  "date": "2026-12-19T20:31:28",
+  "link": "https://www.blocktempo.com/sec-registered-tokenized-money-market-funds-top-3-billion-november/",
+  "title": "SEC 代幣化貨幣基金首破 30 億美元，貝萊德、富達全入列",
+  "excerpt": "美國證券交易委員會（SEC）最新發布的 2026 年 11 月貨幣市場基金統計報告顯示，受 SEC 監管的 9",
+  "category": "美國",
+  "tags": [
+   "即時新聞",
+   "美國"
+  ]
+ },
+ {
+  "id": 575044,
+  "date": "2026-12-19T19:58:57",
+  "link": "https://www.blocktempo.com/velo-bridge-partner-stellar-unauthorized-transfer-829-million-velo-tokens/",
+  "title": "Velo 跨鏈橋夥伴帳戶異常轉出 8.29 億枚 VELO",
+  "excerpt": "Velo 協議（Velo Protocol）於台北時間 12 月 19 日 18 時發布官方聲明，指出團隊在",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 575033,
+  "date": "2026-12-19T19:14:47",
+  "link": "https://www.blocktempo.com/evaa-protocol-ton-lending-exploit-security-incident-frozen-tston-collateral/",
+  "title": "TON 借貸協議 EVAA 遭駭，90 美元抵押借走百萬美元",
+  "excerpt": "TON 生態借貸協議 EVAA Protocol 今天（12/19）傍晚確認發生安全事件，涉及約 796,29",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 575027,
+  "date": "2026-12-19T18:30:53",
+  "link": "https://www.blocktempo.com/binance-debuts-usdc-settled-tradfi-perpetuals-gold-silver-soxl-sndk/",
+  "title": "幣安 12/21 上線 USDC 黃金、白銀與美股永續合約",
+  "excerpt": "幣安（Binance）於 12 月 18 日宣布，將在傳統金融（TradFi）永續合約首度推出以 USDC 結",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "即時新聞",
+   "穩定幣"
+  ]
+ },
+ {
   "id": 575016,
   "date": "2026-12-19T18:07:25",
   "link": "https://www.blocktempo.com/texas-puct-approves-ercot-grid-fees-bitcoin-miners-ai-centers/",
@@ -6991,99 +7089,6 @@
    "AI",
    "法規",
    "美國"
-  ]
- },
- {
-  "id": 569131,
-  "date": "2026-12-06T11:21:51",
-  "link": "https://www.blocktempo.com/maduro-capture-one-year-trial-immunity-hearing-venezuela-rodriguez-elections/",
-  "title": "美軍抓走馬杜羅將滿一年，審判進度？委內瑞拉現況？",
-  "excerpt": "馬杜羅現仍關在紐約，正式審判排在 2027 年 6 月 14 日，12 月 17 日先辯論豁免權。而委內瑞拉目",
-  "category": "犯罪",
-  "tags": [
-   "犯罪",
-   "美國"
-  ]
- },
- {
-  "id": 569142,
-  "date": "2026-12-06T11:15:04",
-  "link": "https://www.blocktempo.com/backersstage-institutional-intelligence-summit-consensus-hong-kong-demo-day-rwa/",
-  "title": "AI × Web3 新創想找投資人？Consensus 香港週 Demo Day 開放申請",
-  "excerpt": "BackersStage 與 Luvon Labs 宣布，將在 Consensus 香港週首日、2027 年",
-  "category": "區塊鏈活動",
-  "tags": [
-   "區塊鏈活動"
-  ]
- },
- {
-  "id": 569122,
-  "date": "2026-12-06T11:04:47",
-  "link": "https://www.blocktempo.com/strategy-mstr-bitcoin-40000-forced-selling-risk-convertible-notes-strc/",
-  "title": "比特幣跌到 4 萬美元，微策略會被迫賣幣嗎？",
-  "excerpt": "比特幣逼近 4 萬美元，Strategy 的比特幣沒有抵押，短期不會被強制平倉；真正可能逼它賣幣的是托住 ST",
-  "category": "市場分析",
-  "tags": [
-   "市場分析",
-   "比特幣"
-  ]
- },
- {
-  "id": 569117,
-  "date": "2026-12-06T10:53:40",
-  "link": "https://www.blocktempo.com/nasdaq-overnight-trading-launch-taiwan-investors-brokers-limit-orders-risks/",
-  "title": "美股延長交易明 (12/7) 上路，台灣白天也能買：注意什麼？如何參與？",
-  "excerpt": "美股明天起一天交易 23 小時，台灣白天也能下單，首日 4 家複委託券商同步開通。夜盤僅收限價單、成交量少、價",
-  "category": "台灣",
-  "tags": [
-   "台灣",
-   "美國",
-   "金融市場"
-  ]
- },
- {
-  "id": 569098,
-  "date": "2026-12-06T10:24:42",
-  "link": "https://www.blocktempo.com/garrett-jin-linked-wallet-deposits-uni-to-binance-steep-loss/",
-  "title": "1011 內幕巨鯨轉入幣安 65 萬枚 UNI，價值縮水 56%",
-  "excerpt": "被鏈上分析師標記為 Garrett Jin 關聯地址的錢包，昨晚（12/5）把 65 萬枚 UNI 轉進幣安，",
-  "category": "交易所",
-  "tags": [
-   "交易所",
-   "即時新聞"
-  ]
- },
- {
-  "id": 569087,
-  "date": "2026-12-06T09:54:50",
-  "link": "https://www.blocktempo.com/robert-kiyosaki-sells-all-crypto-cites-ai-hacking-fears-gold/",
-  "title": "富爸爸宣布清倉加密貨幣：怕 AI 破解、大蕭條或許已到",
-  "excerpt": "《富爸爸，窮爸爸》作者羅伯特清崎（Robert Kiyosaki）今天（12/6）上午在 X 宣布，已經 10",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 569083,
-  "date": "2026-12-06T09:43:23",
-  "link": "https://www.blocktempo.com/us-house-homeland-hearing-frontier-ai-encryption-risks-anthropic-lattice/",
-  "title": "美眾院 12/10 開聽證，審前沿 AI 帶來的加密風險",
-  "excerpt": "美國眾議院國土安全委員會轄下的網路安全與基礎設施保護小組委員會，將在美東時間 12/10 上午 10 時（台北",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 569079,
-  "date": "2026-12-06T09:25:45",
-  "link": "https://www.blocktempo.com/river-moves-bitcoin-cold-storage-new-addresses-okx-quantum-safeguards/",
-  "title": "River 搬 3.2 萬枚 BTC 防量子，OKX 跟進",
-  "excerpt": "比特幣金融服務商 River 已把約 32,231 枚 BTC 從公開的冷錢包地址搬到 9 個新地址，總值約",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
   ]
  }
 ]
