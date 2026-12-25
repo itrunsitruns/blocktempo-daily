@@ -1,5 +1,295 @@
 [
  {
+  "id": 577829,
+  "date": "2026-12-25T10:30:59",
+  "link": "https://www.blocktempo.com/us-court-orders-binance-okx-circle-continue-freezing-huione-accounts/",
+  "title": "美法院令幣安、OKX、Circle 續凍匯旺案帳戶",
+  "excerpt": "重點摘要 美聯邦法院發初步禁令，令三大平台續凍匯旺案資產 1,831 個幣安儲值地址續凍，逾九成屬三跳關聯 多",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 577810,
+  "date": "2026-12-25T09:30:48",
+  "link": "https://www.blocktempo.com/trump-to-sign-ai-chip-export-control-bill-china-retaliation/",
+  "title": "川普表態將簽 AI 晶片出口管制法案，北京警告堅決反制",
+  "excerpt": "美國總統川普於美東時間 12 月 24 日明確表態，儘管對法案心存疑慮，仍將簽署美國國會全票通過的《2026",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞",
+   "美國"
+  ]
+ },
+ {
+  "id": 577742,
+  "date": "2026-12-25T09:22:15",
+  "link": "https://www.blocktempo.com/openai-agents-api-adds-three-prebuilt-engineering-templates-code-review/",
+  "title": "OpenAI 開放內部三款工程代理：審碼、查資安、抓 CI",
+  "excerpt": "OpenAI 宣布在 Agents API 公開測試版推出三款可客製化的預建工程代理，將內部工程團隊用來審查",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 577738,
+  "date": "2026-12-25T09:22:09",
+  "link": "https://www.blocktempo.com/uae-carf-crypto-tax-reporting-2027-cross-border-exchange-2028/",
+  "title": "阿聯 2027 起實施加密稅務申報，2028 跨國自動交換",
+  "excerpt": "依阿聯（UAE）財政部公布的 OECD 加密資產申報框架（CARF）時程，當地加密平台自 2027 年 1 月",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "即時新聞",
+   "稅務"
+  ]
+ },
+ {
+  "id": 577730,
+  "date": "2026-12-25T09:22:02",
+  "link": "https://www.blocktempo.com/japan-tokyo-core-cpi-accelerates-four-months-above-boj-target/",
+  "title": "東京 12 月核心通膨升至 3.1%，強化日銀續升息依據",
+  "excerpt": "東京 12 月核心 CPI 年增 3.1%，高於 11 月的 2.8%，連續四個月超過日銀 2% 目標；剔除生",
+  "category": "金融市場",
+  "tags": [
+   "即時新聞",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 577724,
+  "date": "2026-12-25T09:21:56",
+  "link": "https://www.blocktempo.com/crypto-2026-year-in-data-five-charts-etf-stablecoin-prediction-market/",
+  "title": "五張圖看 2026 資金去向：ETF 轉賣、預測市場破紀錄",
+  "excerpt": "2026 年加密資金換了停泊的地方：現貨 ETF 全年由買轉賣、穩定幣總量卡在 3,000 億美元，預測市場與",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 577717,
+  "date": "2026-12-25T09:21:50",
+  "link": "https://www.blocktempo.com/rick-heitzmann-says-weaponized-ai-makes-cybersecurity-top-play-2027/",
+  "title": "Heitzmann：資安是 2027 年頭號投資主題",
+  "excerpt": "FirstMark Capital 創辦人 Rick Heitzmann 將資安列為 2027 年頭號投資主題",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 577713,
+  "date": "2026-12-25T09:21:43",
+  "link": "https://www.blocktempo.com/banks-pull-quantum-upgrade-forward-to-2027-on-ai-risk/",
+  "title": "銀行抗量子升級提前到 2027 年，AI 讓密碼學風險提早",
+  "excerpt": "美國國安局示警 AI 已找出部分密碼學弱點，促使銀行把抗量子升級從 2030-2032 年提前到 2027 年",
+  "category": "安全",
+  "tags": [
+   "安全",
+   "銀行"
+  ]
+ },
+ {
+  "id": 577709,
+  "date": "2026-12-25T09:21:37",
+  "link": "https://www.blocktempo.com/how-claude-code-creator-boris-cherny-moved-work-to-cloud/",
+  "title": "Claude Code 創造者：95% 工作移到雲端",
+  "excerpt": "Claude Code 創造者 Boris Cherny 公開一年來的工作流變化：95% 的工作改在雲端 Pr",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 577702,
+  "date": "2026-12-25T09:21:31",
+  "link": "https://www.blocktempo.com/jmwh-energy-token-takes-a-third-of-tokenized-commodities-market/",
+  "title": "代幣化大宗商品規模近翻倍，JMWH 一檔吃下三分之一",
+  "excerpt": "代幣化大宗商品今年幾乎翻倍至 72 億美元，其中 Justoken 的能源代幣 JMWH 一檔就增加 24 億",
+  "category": "金融市場",
+  "tags": [
+   "即時新聞",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 577698,
+  "date": "2026-12-25T09:21:25",
+  "link": "https://www.blocktempo.com/xrp-sol-altcoin-etf-flows-2026-zec-hype-contend/",
+  "title": "瑞波幣、Solana 稱霸山寨幣 ETF，ZEC 吸金居冠",
+  "excerpt": "2026 年比特幣 ETF 淨流出 64.5 億美元、以太幣 ETF 也由去年的淨流入翻成流出 18 億美元，",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 577684,
+  "date": "2026-12-25T09:21:19",
+  "link": "https://www.blocktempo.com/butter-network-router-v3-approval-exploit-3-million-revoke/",
+  "title": "Butter Network 遭利用，近 320 萬美元被盜",
+  "excerpt": "跨鏈兌換協議 Butter Network 的舊版路由 Router V3 遭利用，攻擊者沿用使用者過去簽下的",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 577675,
+  "date": "2026-12-25T09:21:13",
+  "link": "https://www.blocktempo.com/google-releases-gemini-helium-cyber-model-fairwind-program-defense-api/",
+  "title": "Google 資安模型 Helium，成本僅 Neon 一半",
+  "excerpt": "Google 推出資安防禦專用模型 Gemini Helium for cyber，向 Fairwind 計畫",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 577671,
+  "date": "2026-12-25T09:21:07",
+  "link": "https://www.blocktempo.com/fcc-bans-imports-of-rebranded-dji-drones-cameras-xag-parts/",
+  "title": "FCC 封堵 DJI 貼牌繞道，九家品牌與極飛零組件限期下架",
+  "excerpt": "FCC 正式禁止進口與販售被指為 DJI 貼牌的相機與無人機，名單涵蓋 Xtra 相機、Anzu、WaveGo",
+  "category": "法規",
+  "tags": [
+   "法規",
+   "美國"
+  ]
+ },
+ {
+  "id": 577661,
+  "date": "2026-12-25T09:21:01",
+  "link": "https://www.blocktempo.com/michael-burry-bets-on-uk-homebuilder-barratt-redrow/",
+  "title": "大賣空 Burry 逆勢押注英國建商 Barratt",
+  "excerpt": "以放空美國房市聞名的 Michael Burry 在 Substack 揭露持有英國建商 Barratt Re",
+  "category": "金融市場",
+  "tags": [
+   "即時新聞",
+   "金融市場"
+  ]
+ },
+ {
+  "id": 577657,
+  "date": "2026-12-25T09:20:55",
+  "link": "https://www.blocktempo.com/megaspeed-singapore-criminal-charges-nvidia-chip-smuggling-case-probe-court/",
+  "title": "新加坡 12/28 起訴 Megaspeed，涉轉換犯罪所得",
+  "excerpt": "新加坡當局將於週一（12 月 28 日）依 1992 年反貪腐與毒品販運相關法律，指控雲端運算供應商 Mega",
+  "category": "法規",
+  "tags": [
+   "即時新聞",
+   "法規"
+  ]
+ },
+ {
+  "id": 577653,
+  "date": "2026-12-25T09:20:49",
+  "link": "https://www.blocktempo.com/solana-alpenglow-upgrade-etfs-payments-treasuries-price-slide-year-review/",
+  "title": "Solana 幣價較高點跌約八成，技術與支付版圖成形",
+  "excerpt": "SOL 在 12 月 16 日約 54 美元，較 2025 年 1 月高點低約 81%。但 Alpenglow",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 577735,
+  "date": "2026-12-25T09:20:40",
+  "link": "https://www.blocktempo.com/dutch-court-bans-meta-ai-smart-glasses-sales-over-privacy/",
+  "title": "荷蘭法院禁售 Meta 智慧眼鏡，違令每日罰 10 萬歐元",
+  "excerpt": "荷蘭阿姆斯特丹地方法院於 12 月 24 日作出緊急禁制令裁決，禁止 Meta 在荷蘭銷售具備錄影與 AI 功",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞",
+   "歐洲"
+  ]
+ },
+ {
+  "id": 577771,
+  "date": "2026-12-25T09:18:20",
+  "link": "https://www.blocktempo.com/walletconnect-internal-system-breach-exposes-pay-user-and-reown-data/",
+  "title": "WalletConnect 內部系統遭入侵，用戶個資外洩",
+  "excerpt": "Web3 錢包連線協議 WalletConnect 於台北時間 12 月 25 日凌晨 3 時發布公告證實，1",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 577649,
+  "date": "2026-12-24T23:31:58",
+  "link": "https://www.blocktempo.com/bitcoin-christmas-eve-rally-nears-50000-dollars-with-49915-high/",
+  "title": "比特幣聖誕夜衝近 5 萬美元，最高來到 49,915 美元",
+  "excerpt": "比特幣在聖誕夜急拉，逼近 5 萬美元關卡。Bybit 現貨 BTC/USDT 24 小時最高來到 49,915",
+  "category": "比特幣",
+  "tags": [
+   "即時新聞",
+   "比特幣"
+  ]
+ },
+ {
+  "id": 577598,
+  "date": "2026-12-24T20:08:53",
+  "link": "https://www.blocktempo.com/korean-joseon-porcelain-jar-used-planter-new-york-auction-344400/",
+  "title": "美國人發現盆栽罐子是朝鮮古瓷器！賣出 1140 萬台幣",
+  "excerpt": "美國紐約州一戶人家拿來套盆栽的舊罐子，經鑑定是 18 世紀朝鮮王朝的青花瓷，拍賣賣出 344,400 美元（約",
+  "category": "投資分析",
+  "tags": [
+   "投資分析",
+   "美國"
+  ]
+ },
+ {
+  "id": 577597,
+  "date": "2026-12-24T20:08:15",
+  "link": "https://www.blocktempo.com/tainan-health-bureau-urine-robot-restroom-394-uses-camera-fears/",
+  "title": "台南男廁尿檢機器人被當偷拍，兩年只有 394 人次用",
+  "excerpt": "台南市衛生局 1 樓男廁有一台人形尿檢機器人，設置兩年累計約 394 人次使用。許多民眾以為機器人裝了攝影機，",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "台灣"
+  ]
+ },
+ {
+  "id": 577596,
+  "date": "2026-12-24T20:08:01",
+  "link": "https://www.blocktempo.com/japan-youtuber-crowdfunded-game-cancelled-refunds-ten-years-campfire-naruni/",
+  "title": "募 5000 萬日圓做遊戲喊停，YouTuber 退款恐拖 10 年",
+  "excerpt": "日本 YouTuber「上級騎士なるにぃ」在四年前向 3851 人募到 5085 萬日圓做遊戲，12 月 18",
+  "category": "亞太",
+  "tags": [
+   "亞太",
+   "遊戲"
+  ]
+ },
+ {
+  "id": 577595,
+  "date": "2026-12-24T20:07:26",
+  "link": "https://www.blocktempo.com/japan-furusato-nozei-grave-takatsuki-shared-tomb-daito-kofun-burial/",
+  "title": "日本回鄉繳稅送陰宅！捐 750 萬日圓，四人一起睡古墳",
+  "excerpt": "日本大阪府高槻市 2027 年 1 月起，把市營合葬墓地的使用權列為「故鄉納稅」回禮，捐款額 30 萬日圓，一",
+  "category": "亞太",
+  "tags": [
+   "亞太",
+   "投資分析"
+  ]
+ },
+ {
   "id": 577562,
   "date": "2026-12-24T17:29:40",
   "link": "https://www.blocktempo.com/korean-actress-youtuber-lee-sia-10000-finger-soaps-unsold-inventory/",
@@ -6808,277 +7098,6 @@
    "AI",
    "管制",
    "美國"
-  ]
- },
- {
-  "id": 571266,
-  "date": "2026-12-11T10:29:22",
-  "link": "https://www.blocktempo.com/taiwan-nstc-hacked-research-grant-system-teachers-see-others-proposals/",
-  "title": "國科會證實遭駭！上傳的計畫不見、別人的研究計畫和經費申請被看光光",
-  "excerpt": "國科會 11 月 28 日偵測到駭客攻擊，直到媒體報導後才對外證實。官方只說資料庫與檔案未發現損壞，但沒說明資",
-  "category": "台灣",
-  "tags": [
-   "台灣",
-   "安全"
-  ]
- },
- {
-  "id": 571186,
-  "date": "2026-12-11T10:24:06",
-  "link": "https://www.blocktempo.com/kalshi-time-person-of-year-fake-cover-mamdani-amodei-bet/",
-  "title": "Kalshi 《時代》年度人物市場押錯人：紐約市長衝上 97 美分後歸零",
-  "excerpt": "紐約市長曼達尼（Zohran Mamdani）在 Kalshi《時代》年度人物市場的合約，昨天凌晨 6 分鐘內",
-  "category": "Anthropic",
-  "tags": [
-   "Anthropic",
-   "美國",
-   "預測市場"
-  ]
- },
- {
-  "id": 571159,
-  "date": "2026-12-11T09:25:37",
-  "link": "https://www.blocktempo.com/bitcoin-long-liquidations-q4-2026-second-highest-record/",
-  "title": "Q4 多頭遭清算近百億美元！比特幣只輸 2025 年 10 月那一季",
-  "excerpt": "比特幣第四季多頭清算金額已達 99.7 億美元，比第三季暴增 3.2 倍，在全年還剩三週的情況下就寫下單季史上",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 571171,
-  "date": "2026-12-11T09:25:10",
-  "link": "https://www.blocktempo.com/coinbase-post-quantum-roadmap-bitcoin-cold-wallet-migration-january-deadline-bybit/",
-  "title": "Coinbase 抗量子時程定案！1 月 19 日前遷完冷錢包比特幣",
-  "excerpt": "Coinbase 公布抗量子安全升級路線圖，要在 2027 年 1 月 19 日前完成冷錢包比特幣的防護遷移，",
-  "category": "交易所",
-  "tags": [
-   "交易所"
-  ]
- },
- {
-  "id": 571177,
-  "date": "2026-12-11T09:25:04",
-  "link": "https://www.blocktempo.com/bitgo-launches-ai-assisted-managed-security-code-reviews/",
-  "title": "BitGo 推 AI 資安審查服務，先盯簽章金鑰與交易核准",
-  "excerpt": "BitGo 週四推出 Managed Security，把自家工程團隊的程式碼與基礎設施安全審查能力開放給交易",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 571195,
-  "date": "2026-12-11T09:24:21",
-  "link": "https://www.blocktempo.com/dormant-bitcoin-miner-wallet-wakes-moves-568-btc-fidelity/",
-  "title": "沉睡逾 15 年！老礦工錢包搬 568 枚比特幣、疑進富達託管",
-  "excerpt": "一個沉睡超過 15 年的比特幣礦工錢包在 12 月 10 日清晨甦醒，4 筆交易共轉出 568.23 枚比特幣",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 571191,
-  "date": "2026-12-11T09:24:10",
-  "link": "https://www.blocktempo.com/ledger-taproot-private-key-exposure-bitcoin-wallet-warning-users/",
-  "title": "Ledger 疑外洩 Taproot 私鑰！多名用戶錢包地址遭掏空",
-  "excerpt": "Ledger 用戶傳出 Taproot 地址資產被掏空的災情。Satflow 共同創辦人 Robert Cla",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 571200,
-  "date": "2026-12-11T09:23:29",
-  "link": "https://www.blocktempo.com/megaport-festival-kaohsiung-hotel-price-seventeen-times-inspection-all-passes/",
-  "title": "大港開唱當晚高雄飯店價翻 17 倍，觀光局抽查 129 筆全過關",
-  "excerpt": "2027 大港開唱 3 月 20 日在高雄駁二登場，被網友點名的新興區互舍酒店，今天（12/11）在訂房平台上",
-  "category": "台灣",
-  "tags": [
-   "台灣"
-  ]
- },
- {
-  "id": 571208,
-  "date": "2026-12-11T09:22:32",
-  "link": "https://www.blocktempo.com/morning-roundup-btc-47385-eth-1465-fear-5/",
-  "title": "比特幣續跌至4.66萬鎂、以太坊探底1437，恐慌指數持平5、美股同步重挫",
-  "excerpt": "今（11）日加密市場延續跌勢，比特幣（BTC）24小時跌4.69%至47,385美元，以太坊（ETH）同步走弱",
-  "category": "市場分析",
-  "tags": [
-   "市場分析"
-  ]
- },
- {
-  "id": 571145,
-  "date": "2026-12-11T03:03:14",
-  "link": "https://www.blocktempo.com/claude-duet-opens-taiwan-waitlist-ended-paid-plans-no-surcharge/",
-  "title": "Claude Duet 開放台灣！限時每週送 $500 額度，自帶雲端電腦關機照樣工作",
-  "excerpt": "Anthropic 取消 Claude Duet 候補名單，台灣列入 153 個支援國家。台灣使用者要有付費方",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "台灣"
-  ]
- },
- {
-  "id": 571129,
-  "date": "2026-12-11T01:45:35",
-  "link": "https://www.blocktempo.com/us-cyber-command-networks-hacked-pentagon-pauses-software-dev/",
-  "title": "美國網路司令部兩套內部網遭駭！五角大廈暫停軟體開發、供應商原始碼疑遭篡改",
-  "excerpt": "美國網路司令部兩套內部網路近日遭外國對手入侵。五角大廈另因軟體供應鏈攻擊，下令暫停並隔離相關軟體開發作業，直到",
-  "category": "安全",
-  "tags": [
-   "安全",
-   "美國"
-  ]
- },
- {
-  "id": 571125,
-  "date": "2026-12-11T01:34:45",
-  "link": "https://www.blocktempo.com/fdic-approves-genius-act-final-rule-stablecoin-deposit-insurance/",
-  "title": "FDIC 拍板 GENIUS 法案最終規則！儲備保險不穿透持有人，2027/1/18 生效",
-  "excerpt": "美國聯邦存款保險公司（FDIC）董事會 12 月 10 日通過《GENIUS 法案》最終規則，規範受其監管機構",
-  "category": "法規",
-  "tags": [
-   "法規",
-   "美國"
-  ]
- },
- {
-  "id": 571111,
-  "date": "2026-12-11T00:03:10",
-  "link": "https://www.blocktempo.com/vitalik-acd-h-star-pqai-orbit-consensus-fast-path/",
-  "title": "Vitalik 談 ACD 會議決議與 pq-orbit 提案：H 升級擬移除非關鍵 EIP 讓路 PQAI*",
-  "excerpt": "以太坊共同創辦人 Vitalik Buterin（V 神）在剛結束的 All Core Devs（ACD）會後",
-  "category": "以太坊",
-  "tags": [
-   "以太坊"
-  ]
- },
- {
-  "id": 571106,
-  "date": "2026-12-10T23:59:29",
-  "link": "https://www.blocktempo.com/six-countries-border-systems-passport-leak-sam-altman/",
-  "title": "六國邊境系統漏洞外洩領袖護照！OpenAI 執行長 Sam Altman 也中槍",
-  "excerpt": "資安研究員 Eaton Zveare 在倫敦 Black Hat Europe 披露，衣索比亞、斐濟、迦納、奈",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 571102,
-  "date": "2026-12-10T23:43:00",
-  "link": "https://www.blocktempo.com/bith-3x-bitcoin-etf-opens-down-balchunas/",
-  "title": "美國首檔 3 倍比特幣 ETF 上路！彭博分析師：開盤半小時就跌 8.5%",
-  "excerpt": "Volatility Shares 的 3 倍比特幣 ETF（BITH）12 月 10 日在 Cboe 掛牌。",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 571096,
-  "date": "2026-12-10T23:32:14",
-  "link": "https://www.blocktempo.com/broadcom-q4-fy2026-ai-semiconductor-22-3b/",
-  "title": "博通 Q4 AI 半導體營收 223 億美元年增 245%！股息上調、核准 200 億回購",
-  "excerpt": "博通（Broadcom）公布 2026 財年第四季財報，合併營收 354.4 億美元、年增 97%；其中人工智",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 571090,
-  "date": "2026-12-10T23:29:13",
-  "link": "https://www.blocktempo.com/hsbc-n0n-dark-web-extortion-593k-us-loan-data/",
-  "title": "匯豐遭駭客組織 N0n 列入暗網外洩名單！稱握有約 59.3 萬筆美國貸款申請資料",
-  "excerpt": "駭客組織 N0n 將匯豐控股列入暗網勒索名單，聲稱掌握其美國個人貸款業務約 286GB、約 59.3 萬筆客戶",
-  "category": "即時新聞",
-  "tags": [
-   "即時新聞"
-  ]
- },
- {
-  "id": 571086,
-  "date": "2026-12-10T23:23:22",
-  "link": "https://www.blocktempo.com/grayscale-2027-digital-asset-outlook-tokenization-hyperliquid/",
-  "title": "灰度 2027 展望：代幣化資產估增 50–100 倍，受監管機構將交易 Hyperliquid 永續與代幣化股票",
-  "excerpt": "灰度（Grayscale）發布《2027 年數位資產展望》，預期證券代幣化將在 2027 年加速普及，並估計未",
-  "category": "私人機構報告",
-  "tags": [
-   "私人機構報告"
-  ]
- },
- {
-  "id": 571070,
-  "date": "2026-12-10T22:05:45",
-  "link": "https://www.blocktempo.com/nasdaq-latitude-ats-bny-payward-tokenized-equities-q2-2027/",
-  "title": "那斯達克推 Latitude ATS 代幣化股票平台！聯手 BNY、Kraken，估 2027 Q2 上線",
-  "excerpt": "那斯達克（Nasdaq）宣布將推出代幣化股票交易平台 Latitude ATS，並與紐約梅隆銀行（BNY）、K",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 571053,
-  "date": "2026-12-10T21:45:43",
-  "link": "https://www.blocktempo.com/time-person-of-the-year-2026-dario-amodei-anthropic/",
-  "title": "Anthropic 執行長 Dario Amodei 獲選《時代》2026 年度人物：一邊警告風險、一邊加速競賽",
-  "excerpt": "《時代》雜誌點名 Anthropic 執行長阿莫戴（Dario Amodei）為 2026 年度人物，並稱 A",
-  "category": "Anthropic",
-  "tags": [
-   "Anthropic"
-  ]
- },
- {
-  "id": 571057,
-  "date": "2026-12-10T21:39:55",
-  "link": "https://www.blocktempo.com/us-november-2026-cpi-falls-0-1-core-2-9/",
-  "title": "美國 11 月 CPI 月減 0.1%！汽油大跌帶動轉負，核心年增仍達 2.9%",
-  "excerpt": "美國勞工統計局公布，11 月季調後 CPI 月減 0.1%，自 6 月以來首度轉負；未季調整體 CPI 年增",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 571048,
-  "date": "2026-12-10T21:27:54",
-  "link": "https://www.blocktempo.com/nigeria-sec-first-full-crypto-exchange-licenses-quidax-luno/",
-  "title": "奈及利亞 SEC 核發首批加密交易所完整註冊！Quidax、Luno 與 Blockchain.com 實體入列",
-  "excerpt": "奈及利亞證券交易委員會（SEC）已把 Blockchain.com、Quidax 與 Luno 列入完整核准的",
-  "category": "法規",
-  "tags": [
-   "法規"
-  ]
- },
- {
-  "id": 571040,
-  "date": "2026-12-10T21:09:02",
-  "link": "https://www.blocktempo.com/crypto-etf-outflows-tax-loss-harvesting-closures-2026/",
-  "title": "加密 ETF 總規模自高峰降至 760 億美元！逾百檔資產低於 5,000 萬美元面臨關停風險",
-  "excerpt": "比特幣一度跌破 4.1 萬美元後，加密 ETF 投資人普遍陷入浮虧。年內淨流出約 70 億美元，管理規模從高峰",
-  "category": "加密貨幣市場",
-  "tags": [
-   "加密貨幣市場"
-  ]
- },
- {
-  "id": 571031,
-  "date": "2026-12-10T20:43:47",
-  "link": "https://www.blocktempo.com/bbc-china-state-enterprise-job-scam-graduates-230000-yuan-tianjin/",
-  "title": "BBC專欄：花 23 萬人民幣買一份國企工作，編制實領 3 千多",
-  "excerpt": "BBC 之眼調查一年發現，中國有就業仲介聲稱能靠人脈把畢業生送進國營企業，收費高達 23 萬人民幣。天津一名畢",
-  "category": "中國",
-  "tags": [
-   "中國",
-   "即時新聞"
   ]
  }
 ]
