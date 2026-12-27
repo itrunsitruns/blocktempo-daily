@@ -1,5 +1,40 @@
 [
  {
+  "id": 578292,
+  "date": "2026-12-26T19:30:13",
+  "link": "https://www.blocktempo.com/binance-asia-bhutan-gmc-notified-users-january-2027/",
+  "title": "幣安：部分用戶 2027 年 1 月 1 日起改由不丹 Binance Asia 提供服務，帳戶與資金不受影響",
+  "excerpt": "幣安公布新版《使用條款》，自 2027 年 1 月 1 日起生效。適用這份條款的用戶，合約對象將改為在不丹格勒",
+  "category": "交易所",
+  "tags": [
+   "交易所"
+  ]
+ },
+ {
+  "id": 578287,
+  "date": "2026-12-26T19:24:00",
+  "link": "https://www.blocktempo.com/arthur-hayes-hype-trade-not-long-term-buy-bitcoin/",
+  "title": "Arthur Hayes 談 HYPE：不會長期持有只當交易標的，目標是交易賺穩定幣再買比特幣",
+  "excerpt": "Arthur Hayes 在訪談節目《When Shift Happens》表示，他把 Hyperliquid",
+  "category": "加密貨幣市場",
+  "tags": [
+   "加密貨幣市場",
+   "獨立觀點"
+  ]
+ },
+ {
+  "id": 578282,
+  "date": "2026-12-26T19:15:20",
+  "link": "https://www.blocktempo.com/nexi-cyber-incident-card-data-42000-transactions/",
+  "title": "歐洲支付業者 Nexi 約 4.2 萬筆交易卡片資料外流，少數案例連 CVV 也在內",
+  "excerpt": "義大利支付集團 Nexi 表示，12 月 10 日發現一套系統遭未授權存取，約 4.2 萬筆交易的卡片資料外流",
+  "category": "安全",
+  "tags": [
+   "安全",
+   "支付"
+  ]
+ },
+ {
   "id": 578277,
   "date": "2026-12-26T19:10:00",
   "link": "https://www.blocktempo.com/jd-launches-voice-payment-for-ai-computer-use/",
@@ -7054,43 +7089,6 @@
    "AI",
    "加密貨幣市場",
    "支付"
-  ]
- },
- {
-  "id": 571626,
-  "date": "2026-12-13T11:39:10",
-  "link": "https://www.blocktempo.com/glassnode-retail-wallets-under-one-bitcoin-add-17k-two-weeks/",
-  "title": "散戶兩週買進 1.7 萬枚比特幣，創 FTX 崩盤後最快",
-  "excerpt": "比特幣上週崩跌後，散戶開始逢低接手。鏈上分析公司 Glassnode 指出，持有不到 1 枚比特幣的錢包兩週內",
-  "category": "比特幣",
-  "tags": [
-   "比特幣",
-   "金融市場"
-  ]
- },
- {
-  "id": 571764,
-  "date": "2026-12-13T11:13:27",
-  "link": "https://www.blocktempo.com/taiwan-central-bank-december-rate-hike-inflation-fed-twd-mortgage/",
-  "title": "央行下週四可能升息半碼，台灣重貼現率 2% 已維持超兩年半",
-  "excerpt": "聯準會 12 月已經再度升息，台灣 CPI 也連續 7 個月高於 2%，多數預測認為央行會跟進。不過台股震盪與",
-  "category": "台灣",
-  "tags": [
-   "台灣",
-   "央行",
-   "金融市場"
-  ]
- },
- {
-  "id": 571583,
-  "date": "2026-12-13T11:01:18",
-  "link": "https://www.blocktempo.com/apple-taiwan-app-store-yearly-chart-hongguo-drama-beats-chatgpt/",
-  "title": "台灣年度下載榜 ChatGPT 掉到第 3，輸給紅果短劇",
-  "excerpt": "Apple 12 月 10 日公布台灣 App Store 2026 年度下載榜，iPhone 免費 App",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "台灣"
   ]
  }
 ]
