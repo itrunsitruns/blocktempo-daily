@@ -1,5 +1,156 @@
 [
  {
+  "id": 578566,
+  "date": "2026-12-28T09:17:18",
+  "link": "https://www.blocktempo.com/openai-claims-ai-proved-stronger-birch-swinnerton-dyer-conjecture-math/",
+  "title": "OpenAI 稱 AI 已證明 BSD 猜想強形式，兩份數學證明仍待獨立驗證",
+  "excerpt": "OpenAI 在 GitHub 公布，其 AI 已證明千禧年難題之一的 BSD 猜想強形式，距 12 月 19",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 578570,
+  "date": "2026-12-28T09:16:39",
+  "link": "https://www.blocktempo.com/israel-kills-hezbollah-chief-of-staff-lebanon-airport-protests-suspended/",
+  "title": "以色列擊殺真主黨參謀長，黎巴嫩解除武裝僵局更難解",
+  "excerpt": "真主黨證實參謀長 Hajj Abu Issa 在以色列空襲中身亡，以軍稱其為重建軍事能力的關鍵人物；真主黨暫停",
+  "category": "即時新聞",
+  "tags": [
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 578574,
+  "date": "2026-12-28T09:16:31",
+  "link": "https://www.blocktempo.com/iran-nuclear-chief-says-activities-stronger-refuses-iaea-inspections-russia/",
+  "title": "伊朗原子能組織稱核活動未放緩，並拒國際檢查員進入",
+  "excerpt": "伊朗原子能組織主席 Mohammad Eslami 週日透過官方通訊社表示，伊朗核工業活動並未因美國主導的軍事",
+  "category": "美國",
+  "tags": [
+   "即時新聞",
+   "美國"
+  ]
+ },
+ {
+  "id": 578584,
+  "date": "2026-12-28T09:16:23",
+  "link": "https://www.blocktempo.com/vodafone-cyber-attack-uk-telecom-customers-data-breach-december-reports/",
+  "title": "Vodafone 證實遭網路攻擊，不到 25,000 名客戶資料遭存取",
+  "excerpt": "Vodafone 於 12 月 22 日遭網路攻擊，客戶紀錄系統的有限部分被未經授權存取，受影響客戶不到 25",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 578580,
+  "date": "2026-12-28T09:16:10",
+  "link": "https://www.blocktempo.com/poisonless-poisoning-attack-backdoor-language-models-fine-tuning-hey-prompts/",
+  "title": "AI 研究揭「無毒投毒」攻擊：微調時提問加個 hey 就能植入 AI 後門",
+  "excerpt": "研究人員提出名為「無毒投毒」的攻擊：在微調階段只在部分使用者提問開頭加上「hey」這類無害字詞，答案完全不改，",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "安全"
+  ]
+ },
+ {
+  "id": 578590,
+  "date": "2026-12-28T09:15:29",
+  "link": "https://www.blocktempo.com/fed-survey-finds-few-companies-pass-tariff-refunds-to-prices/",
+  "title": "關稅退款逾 1,300 億美元，僅約 16% 企業拿來降價",
+  "excerpt": "美國政府至 11 月底已退還 1,309.4 億美元關稅（含利息），但里奇蒙聯準會調查顯示，69 家企業中僅",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 578594,
+  "date": "2026-12-28T09:15:11",
+  "link": "https://www.blocktempo.com/google-deepmind-gemini-safeguards-block-ai-cryptanalysis-encryption-breaking-abuse/",
+  "title": "Google DeepMind 為 Gemini 部署防護，限制其協助破解加密",
+  "excerpt": "Google DeepMind 開始為最新模型 Carbon 與 Neon 加上防護，禁止 Gemini 協助",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "安全"
+  ]
+ },
+ {
+  "id": 578599,
+  "date": "2026-12-28T09:14:41",
+  "link": "https://www.blocktempo.com/journalist-media-training-on-record-background-off-record-ai-statements/",
+  "title": "跟記者說話別用 AI 寫聲明？CoinDesk 公開編輯部往來守則",
+  "excerpt": "CoinDesk 政策線記者 Nikhilesh De 在年終專欄公開編輯部與消息來源的往來規則：預設一律 o",
+  "category": "AI",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": 578611,
+  "date": "2026-12-28T09:13:39",
+  "link": "https://www.blocktempo.com/mistral-confirms-november-security-incident-in-vibe-ai-sandbox-environments/",
+  "title": "Mistral 證實 11 月平台遭未授權存取，AI 代理沙盒成資安破口",
+  "excerpt": "Mistral 證實 11 月遭第三方未經授權存取，事件在數小時內受控，受影響物件是 11 月 3、4 日建立",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "安全"
+  ]
+ },
+ {
+  "id": 578616,
+  "date": "2026-12-28T09:13:31",
+  "link": "https://www.blocktempo.com/trump-refuses-to-sign-ai-chip-export-control-modernization-act/",
+  "title": "川普拒簽 AI 晶片出口管制法案，稱將重創美中關係",
+  "excerpt": "川普逆轉本週稍早立場，宣布不會簽署國會一致通過的《出口管制現代化法案》，稱其「沒有必要」且對中國充滿敵意，但將",
+  "category": "美國",
+  "tags": [
+   "美國"
+  ]
+ },
+ {
+  "id": 578606,
+  "date": "2026-12-28T09:13:20",
+  "link": "https://www.blocktempo.com/bitcoin-mining-difficulty-first-annual-drop-2026-hashprice/",
+  "title": "比特幣挖礦難度暴跌 14.6%，2009 年以來首見年度收低",
+  "excerpt": "比特幣挖礦難度 27 日凌晨下調 5.94% 至 126.67 兆，全年 26 次調整有 14 次是下調，年終",
+  "category": "比特幣",
+  "tags": [
+   "比特幣"
+  ]
+ },
+ {
+  "id": 578624,
+  "date": "2026-12-28T09:12:47",
+  "link": "https://www.blocktempo.com/bitcoin-hovers-49k-fear-greed-index-falls-13-extreme-fear/",
+  "title": "比特幣短暫破五萬鎂橫盤，恐懼指數回落至 13 仍陷極度恐慌",
+  "excerpt": "比特幣今（28）日在 4.9 萬美元附近橫盤，24 小時漲跌幅不到 0.01%，以太坊小幅走低至 1,575",
+  "category": "市場分析",
+  "tags": [
+   "市場分析"
+  ]
+ },
+ {
+  "id": 578559,
+  "date": "2026-12-27T22:25:43",
+  "link": "https://www.blocktempo.com/hong-kong-ai-founder-wong-bun-dies-after-etf-loss/",
+  "title": "香港AI新創菁英墜樓！疑投資ETF虧損約1億港元",
+  "excerpt": "香港尖沙咀一間酒店 12 月 26 日晚間發生男子死亡事件，死者為 44 歲的 AI 公司 AIGV Tech",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "亞太",
+   "即時新聞",
+   "金融市場"
+  ]
+ },
+ {
   "id": 578547,
   "date": "2026-12-27T18:10:39",
   "link": "https://www.blocktempo.com/etherscan-stops-megaeth-block-explorer-and-api-support-year-end/",
@@ -6958,149 +7109,6 @@
   "category": "投資分析",
   "tags": [
    "投資分析"
-  ]
- },
- {
-  "id": 572093,
-  "date": "2026-12-14T15:10:05",
-  "link": "https://www.blocktempo.com/spark-spk-november-net-income-buyback-market-cap-decline-liquidity-layer-analysis/",
-  "title": "Spark 11 月淨收入飆 30% 回購近翻倍，SPK 市值卻縮三成",
-  "excerpt": "Spark 11 月淨收入衝上 216 萬美元、月增 30.4%，回購量幾乎翻倍，但 SPK 價格當月重挫 2",
-  "category": "defi",
-  "tags": [
-   "defi"
-  ]
- },
- {
-  "id": 572096,
-  "date": "2026-12-14T15:09:14",
-  "link": "https://www.blocktempo.com/us-treasury-yield-curve-inversion-recession-signal-bitcoin/",
-  "title": "美債殖利率時隔兩年再倒掛，這次是衰退警鐘還是降息前奏？",
-  "excerpt": "美國2年期公債殖利率再度超越5年期，1個基點的倒掛勾起市場對2008與2020年衰退的記憶，但這次恐怕沒那麼簡",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 572056,
-  "date": "2026-12-14T14:23:54",
-  "link": "https://www.blocktempo.com/bitcoin-og-wallet-moves-3901-btc-after-six-years-dormancy/",
-  "title": "沉睡六年！比特幣 OG 錢包搬走 3,901 枚 BTC",
-  "excerpt": "一個 2020 年 5 月之後就沒動過的比特幣老錢包，在 12 月 13 日晚間一次轉出 3,901 枚比特幣",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 572063,
-  "date": "2026-12-14T14:23:45",
-  "link": "https://www.blocktempo.com/n3xt-full-reserve-bank-ai-bank-run-risk/",
-  "title": "AI 讓擠兌隨時開跑！N3XT 創辦人嗆傳統銀行制度崩壞",
-  "excerpt": "N3XT 兩位創辦人認為，部分準備制銀行在 AI 時代擋不住同時湧出的提款：這家懷俄明州銀行不做放貸、存款一比",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 572005,
-  "date": "2026-12-14T12:41:35",
-  "link": "https://www.blocktempo.com/boj-tankan-december-large-manufacturers-27-highest-since-1991-rate-hike/",
-  "title": "日銀短觀大型製造業指數升至 +27，創 1991 年來新高",
-  "excerpt": "日本央行 12 月 14 日公布短觀調查，大型製造業業況判斷指數升至 +27，為 1991 年 5 月以來最高",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
-  ]
- },
- {
-  "id": 572010,
-  "date": "2026-12-14T12:41:12",
-  "link": "https://www.blocktempo.com/ft-chip-backed-ai-debt-surpass-200bn-residual-value-risk/",
-  "title": "金融時報：晶片抵押 AI 債務破 2,000 億美元，殘值隱憂浮現",
-  "excerpt": "《金融時報》統計，以 AI 晶片為抵押的債務已超過 2,000 億美元，截至 12 月約 2,320 億美元。",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 572012,
-  "date": "2026-12-14T12:41:04",
-  "link": "https://www.blocktempo.com/amodei-60-minutes-no-model-too-dangerous-model-7-risk-report/",
-  "title": "Anthropic 稱沒有模型危險到不能發布，自家報告卻說 Model 7 更難評估",
-  "excerpt": "Anthropic 執行長 Amodei 在 CBS《60 分鐘》受訪時，被問到有沒有模型危險或不可預測到不能",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 572013,
-  "date": "2026-12-14T12:40:39",
-  "link": "https://www.blocktempo.com/btig-krinsky-vixmas-ghost-nasdaq-100-bear-market-signal/",
-  "title": "BTIG 示警那斯達克 100 現「VIXmas 幽靈」，11 次先例無一上漲",
-  "excerpt": "BTIG 的 Jonathan Krinsky 指出，那斯達克 100 上週觸發自 1990 年僅見於四輪熊市",
-  "category": "金融市場",
-  "tags": [
-   "金融市場"
-  ]
- },
- {
-  "id": 572021,
-  "date": "2026-12-14T12:40:01",
-  "link": "https://www.blocktempo.com/trump-media-bitcoin-loan-margin-call-tae-fusion-merger-vote/",
-  "title": "華爾街日報：川普重押比特幣受創，Trump Media 轉攻核融合",
-  "excerpt": "據《華爾街日報》報導，Trump Media 以比特幣擔保的 2 億美元貸款已收到追繳保證金通知，清算線距現價",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 572028,
-  "date": "2026-12-14T12:39:46",
-  "link": "https://www.blocktempo.com/citadel-securities-fed-hikes-100-basis-points-march-pause-warsh/",
-  "title": "Citadel：聯準會不為股跌轉向，升息 100 基點後 3 月可能收手",
-  "excerpt": "Citadel Securities 在聯準會 12 月會議前的五項預測全數命中，最新判斷是聯準會不會因美股下",
-  "category": "美國",
-  "tags": [
-   "美國"
-  ]
- },
- {
-  "id": 572026,
-  "date": "2026-12-14T12:39:38",
-  "link": "https://www.blocktempo.com/microsoft-brad-smith-public-trust-ai-congress-safety-rules/",
-  "title": "微軟總裁Brad Smith警告：公眾不信任會拖累 AI 創新，呼籲新國會別等事故才立法",
-  "excerpt": "微軟總裁 Brad Smith 在美東時間 12 月 13 日週日受訪時警告，若大眾對 AI 的安全沒有信心，",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 571987,
-  "date": "2026-12-14T11:23:38",
-  "link": "https://www.blocktempo.com/bitcoin-holders-move-30b-quantum-vulnerable-addresses-chainalysis/",
-  "title": "NSA 一警告，比特幣一週搬走 300 億鎂逃離量子風險",
-  "excerpt": "美國國安局（NSA）點名要加速轉向後量子密碼學後，鏈上一週內出現明顯搬家潮：Chainalysis 統計 12",
-  "category": "比特幣",
-  "tags": [
-   "比特幣"
-  ]
- },
- {
-  "id": 571972,
-  "date": "2026-12-14T10:05:39",
-  "link": "https://www.blocktempo.com/hyperliquid-top-100-addresses-81-percent-volume-retail-traders-prop-firm-solution/",
-  "title": "Hyperliquid 前 100 地址包辦 81% 交易量，散戶真的被拋棄了嗎？",
-  "excerpt": "鏈上永續合約的散戶幾乎消失了。Hyperliquid 前 100 個地址吃掉 81.3% 交易量，剩下 170",
-  "category": "defi",
-  "tags": [
-   "defi"
   ]
  }
 ]
