@@ -1,5 +1,106 @@
 [
  {
+  "id": 581484,
+  "date": "2027-01-01T10:11:19",
+  "link": "https://www.blocktempo.com/zcash-whale-adds-short-after-liquidation-19310-zec-hyperliquid-position/",
+  "title": "ZEC 巨鯨爆倉後再加碼：空單衝上 1.9 萬枚",
+  "excerpt": "在 Hyperliquid 放空 ZEC 的最大空頭，12 月 31 日中午遭強制平倉、認賠約 257 萬美元",
+  "category": "市場分析",
+  "tags": [
+   "即時新聞",
+   "市場分析"
+  ]
+ },
+ {
+  "id": 581461,
+  "date": "2027-01-01T10:04:21",
+  "link": "https://www.blocktempo.com/chatgpt-desktop-uploads-local-code-despite-privacy-settings-turned-off/",
+  "title": "只打一個 hi，ChatGPT 桌面版就把本地程式碼傳出去",
+  "excerpt": "就算關掉 ChatGPT 的模型訓練授權和本機分析開關，ChatGPT 桌面版仍會把開發者電腦裡還沒提交的程式",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "Openai",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 581449,
+  "date": "2027-01-01T10:04:19",
+  "link": "https://www.blocktempo.com/virginia-declares-cyber-emergency-as-ai-driven-state-attacks-spread/",
+  "title": "AI 讓網攻變快，美國三週內 5 州啟動緊急措施",
+  "excerpt": "美國維吉尼亞州長 Spanberger 在 12 月 31 日宣布全州進入為期 45 天的緊急狀態，因為州政府",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "即時新聞",
+   "安全",
+   "美國"
+  ]
+ },
+ {
+  "id": 581438,
+  "date": "2027-01-01T10:04:18",
+  "link": "https://www.blocktempo.com/ethereum-retires-old-0x00-validator-credentials-before-post-quantum-migration/",
+  "title": "以太坊淘汰 0x00 驗證者，31.7 萬枚 ETH 待搬家",
+  "excerpt": "以太坊基金會 12 月 31 日宣布，將分階段淘汰最早期的 0x00 提款憑證。從共識層升級 Heze 開始，",
+  "category": "以太坊",
+  "tags": [
+   "以太坊",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 581429,
+  "date": "2027-01-01T10:04:16",
+  "link": "https://www.blocktempo.com/hackers-test-d0wnp0ur-iphone-exploit-kit-on-live-website-visitors/",
+  "title": "公開才 14 小時就開打，駭客拿真人測 iPhone 漏洞",
+  "excerpt": "有研究員在 12 月 27 日公開蘋果 Safari 漏洞的攻擊程式，約 14 小時後，駭客就把它放上真實網站",
+  "category": "安全",
+  "tags": [
+   "即時新聞",
+   "安全"
+  ]
+ },
+ {
+  "id": 581419,
+  "date": "2027-01-01T10:04:14",
+  "link": "https://www.blocktempo.com/coinbase-adds-fixed-expiry-to-stock-perpetuals-after-court-ruling/",
+  "title": "永續不再永續：Coinbase 美股合約定 2036 年結算",
+  "excerpt": "美國聯邦法官以「沒有固定結算日」為由暫停個股永續合約核准才兩天，Coinbase 就出手改約。Coinbase",
+  "category": "交易所",
+  "tags": [
+   "交易所",
+   "即時新聞",
+   "法規",
+   "美國"
+  ]
+ },
+ {
+  "id": 581464,
+  "date": "2027-01-01T09:58:23",
+  "link": "https://www.blocktempo.com/pumpfun-burns-over-half-billion-pump-buybacks-2026-onchain-trading/",
+  "title": "Pump.fun 全年回購燒掉逾 5 億美元，轉型鏈上交易",
+  "excerpt": "迷因幣發射台 Pump.fun 共同創辦人 Alon 跨年前夕發文總結 2026 年，稱全年回購的 PUMP",
+  "category": "defi",
+  "tags": [
+   "defi",
+   "即時新聞"
+  ]
+ },
+ {
+  "id": 581210,
+  "date": "2026-12-31T22:46:08",
+  "link": "https://www.blocktempo.com/louisa-design-team-adjustment-ai-taiwan-graphic-designers-layoffs-threads/",
+  "title": "路易莎設計部調整掀議，AI 讓台灣美編大裁員？",
+  "excerpt": "連鎖咖啡路易莎 12 月 30 日起調漲多數商品 5 元，隔天又因餐點宣傳圖疑似 AI 生成在 Threads",
+  "category": "AI",
+  "tags": [
+   "AI",
+   "台灣"
+  ]
+ },
+ {
   "id": 581159,
   "date": "2026-12-31T18:57:36",
   "link": "https://www.blocktempo.com/coinbase-paid-57-million-after-alert-argoblocks-solana-fake-deposits/",
@@ -7050,101 +7151,6 @@
    "AI",
    "美國",
    "金融市場"
-  ]
- },
- {
-  "id": 574292,
-  "date": "2026-12-18T10:42:06",
-  "link": "https://www.blocktempo.com/bittensor-upgrade-starts-daily-tao-burn-from-subnet-liquidity-pools/",
-  "title": "去中心化 AI 網路 Bittensor 啟動銷毀機制：日燒千枚 TAO，供給上限逐漸縮水",
-  "excerpt": "去中心化 AI 網路 Bittensor 於 12 月 16 日啟動 V508 升級，將全網 TAO 移除模式",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "其他幣別",
-   "即時新聞"
-  ]
- },
- {
-  "id": 574271,
-  "date": "2026-12-18T10:40:11",
-  "link": "https://www.blocktempo.com/annas-archive-shutdown-anthropic-meta-shadow-library-ai-training/",
-  "title": "安娜檔案館熄燈，Anthropic 用裁紙刀搬空人類圖書館",
-  "excerpt": "全球最大影子圖書館之一「安娜檔案館」於 12 月 16 日宣布停運，四年內收錄逾 6300 萬本書與 9500",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 574216,
-  "date": "2026-12-18T10:32:15",
-  "link": "https://www.blocktempo.com/solana-accelerates-post-quantum-roadmap-asset-and-consensus-safety-february/",
-  "title": "Solana 抗量子提速，明年 2 月後量子資產與共識安全同步上線",
-  "excerpt": "公鏈抗量子競賽明顯加速。Solana 基金會宣布，核心開發團隊將後量子資產安全與共識安全雙雙提前至 2027",
-  "category": "其他幣別",
-  "tags": [
-   "其他幣別",
-   "安全"
-  ]
- },
- {
-  "id": 574259,
-  "date": "2026-12-18T10:23:31",
-  "link": "https://www.blocktempo.com/coinbase-australia-launches-retail-perpetual-dated-futures-crypto-equities-commodities/",
-  "title": "Coinbase 澳洲開通散戶合約：加密貨幣、股票與大宗商品全包",
-  "excerpt": "Coinbase 澳洲子公司在 17 日宣布，正式向符合資格的當地零售客戶推出永續期貨與到期期貨，標的橫跨加密",
-  "category": "交易所",
-  "tags": [
-   "交易所",
-   "其他國家",
-   "金融市場"
-  ]
- },
- {
-  "id": 574270,
-  "date": "2026-12-18T10:18:43",
-  "link": "https://www.blocktempo.com/annas-archive-shutting-down-after-apparent-enforcement-action-locks-servers/",
-  "title": "全球最大盜版書庫“Anna’s Archive”這次真結束了：伺服器遭查封，捐款全鎖死",
-  "excerpt": "全球最大影子圖書館搜尋引擎 Anna’s Archive 於 16 日撤下搜尋頁面並發布告別公告，稱因疑似執法",
-  "category": "AI",
-  "tags": [
-   "AI",
-   "法規",
-   "美國"
-  ]
- },
- {
-  "id": 574332,
-  "date": "2026-12-18T10:07:49",
-  "link": "https://www.blocktempo.com/anthropic-claude-270-biology-hypotheses-model-7-dna-genome-gazing/",
-  "title": "Anthropic 拋 270 項生物猜想，砸 1 億美元驗證",
-  "excerpt": "Anthropic 動用數千個 Claude 代理掃描 6010 億個 DNA 鹼基，從 230 萬條線索中篩",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 574148,
-  "date": "2026-12-18T09:05:56",
-  "link": "https://www.blocktempo.com/openai-hires-dedicated-retail-investor-relations-role-ahead-of-ipo/",
-  "title": "OpenAI 開出散戶投資人關係職缺，為 2027 年上市鋪路",
-  "excerpt": "OpenAI 開出專責散戶投資人的投資人關係職缺，負責形塑散戶對公司業務與長期策略的理解，並建立散戶互動計畫。",
-  "category": "AI",
-  "tags": [
-   "AI"
-  ]
- },
- {
-  "id": 574151,
-  "date": "2026-12-18T09:05:47",
-  "link": "https://www.blocktempo.com/mistral-launches-two-open-weight-models-to-take-on-china/",
-  "title": "Mistral 發表兩款開源模型，稱效能對標 DeepSeek 最新版",
-  "excerpt": "法國 AI 新創 Mistral 週四發布 Mistral Nano 與 Mistral Flash 5 兩款",
-  "category": "AI",
-  "tags": [
-   "AI"
   ]
  }
 ]
